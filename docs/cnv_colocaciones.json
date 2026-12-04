@@ -1,7 +1,19 @@
 {
-    "fecha_actualizacion": "03/12/2026 01:34:55",
+    "fecha_actualizacion": "04/12/2026 02:43:04",
     "fuente": "https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion",
     "cerrados": [
+        {
+            "fecha": "3 dic. 2026",
+            "denominacion": "Tu Casa Mas Cerca Fci Cerrado De Creditos",
+            "objeto": "",
+            "sociedad_gerente": "CONO SUR SOCIEDAD GERENTE DE FONDOS COMUNES DE INVERSIÓN",
+            "sociedad_depositaria": "Banco de Valores S.A.",
+            "prospecto": "https://aif2.cnv.gov.ar/Presentations/publicview/F7C31F5D-22F8-4987-A67A-04AAEB569D71",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/689B07E2-81F9-404C-99FB-10483D0A41BA",
+            "aviso_suscripcion": "https://aif2.cnv.gov.ar/Presentations/publicview/08EE1F81-A676-4099-AAE6-C7F58AC8F198",
+            "resultado_colocacion": "https://aif2.cnv.gov.ar/Presentations/publicview/AD190A4A-D686-4952-B8FA-707CCA1200AA",
+            "fecha_iso": "2026-12-03"
+        },
         {
             "fecha": "22 oct. 2026",
             "denominacion": "Fondo Común De Inversión Cerrado Inmobiliario Simón Hotel",
@@ -137,6 +149,15 @@
     ],
     "abiertos": [
         {
+            "fecha": "2 dic. 2026",
+            "denominacion": "Allaria Calificado Iii Fci",
+            "objeto": "Renta Mixta",
+            "sociedad_gerente": "ALLARIA FONDOS ADMINISTRADOS SGFCI S.A.",
+            "sociedad_depositaria": "Banco de Valores S.A.",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/E899BFBF-8188-469B-82D4-5A715AC67BB4",
+            "fecha_iso": "2026-12-02"
+        },
+        {
             "fecha": "1 dic. 2026",
             "denominacion": "Argenfunds Fondo Común De Inversión Abierto Pymes V",
             "objeto": "PyMes",
@@ -219,20 +240,20 @@
         },
         {
             "fecha": "4 nov. 2026",
-            "denominacion": "Quiron Plus",
-            "objeto": "Renta Fija",
-            "sociedad_gerente": "QUIRON ASSET MANAGEMENT S.A.",
-            "sociedad_depositaria": "Banco Comafi S.A.",
-            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/DD4B50E0-4B77-4615-AFBC-E86AA4A540A8",
-            "fecha_iso": "2026-11-04"
-        },
-        {
-            "fecha": "4 nov. 2026",
             "denominacion": "Bavsa Mg Alfa Renta Dólares Balanceado",
             "objeto": "Renta Mixta",
             "sociedad_gerente": "BAVSA FONDOS SA",
             "sociedad_depositaria": "Banco de Valores S.A.",
             "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/9AE64EB3-8B12-4215-BD5F-57303C59271B",
+            "fecha_iso": "2026-11-04"
+        },
+        {
+            "fecha": "4 nov. 2026",
+            "denominacion": "Quiron Plus",
+            "objeto": "Renta Fija",
+            "sociedad_gerente": "QUIRON ASSET MANAGEMENT S.A.",
+            "sociedad_depositaria": "Banco Comafi S.A.",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/DD4B50E0-4B77-4615-AFBC-E86AA4A540A8",
             "fecha_iso": "2026-11-04"
         },
         {
