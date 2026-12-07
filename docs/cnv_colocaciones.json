@@ -1,7 +1,19 @@
 {
-    "fecha_actualizacion": "04/12/2026 02:43:04",
+    "fecha_actualizacion": "07/12/2026 13:39:07",
     "fuente": "https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion",
     "cerrados": [
+        {
+            "fecha": "4 dic. 2026",
+            "denominacion": "Fondo Común De Inversión Cerrado Inmobiliario Simón Hotel",
+            "objeto": "Inmobiliario",
+            "sociedad_gerente": "BALANZ SOCIEDAD GERENTE DE FONDOS COMUNES DE INVERSION S.A.U.",
+            "sociedad_depositaria": "Banco Comafi S.A.",
+            "prospecto": "https://aif2.cnv.gov.ar/Presentations/publicview/1AC33E44-85D0-44AA-8CAF-73FADE42619A",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/4619D9F5-8EF4-4762-8BDB-376E907CAF4A",
+            "aviso_suscripcion": "https://aif2.cnv.gov.ar/Presentations/publicview/D05F2875-D2B4-47E3-BB80-5755603B7178",
+            "resultado_colocacion": "https://aif2.cnv.gov.ar/Presentations/publicview/CD44B8D6-61F6-4BE8-9A2B-57DA366A7322",
+            "fecha_iso": "2026-12-04"
+        },
         {
             "fecha": "3 dic. 2026",
             "denominacion": "Tu Casa Mas Cerca Fci Cerrado De Creditos",
@@ -159,20 +171,20 @@
         },
         {
             "fecha": "1 dic. 2026",
-            "denominacion": "Argenfunds Fondo Común De Inversión Abierto Pymes V",
-            "objeto": "PyMes",
-            "sociedad_gerente": "Argenfunds S.A.",
-            "sociedad_depositaria": "Banco Macro Bansud S.A.",
-            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/2B80E207-7139-47FC-83F0-E8E55DFE2610",
-            "fecha_iso": "2026-12-01"
-        },
-        {
-            "fecha": "1 dic. 2026",
             "denominacion": "Único Liquidez Dólares",
             "objeto": "Mercado de Dinero",
             "sociedad_gerente": "COMAFI ADMINISTRADORA DE INVERSIONES S.G.F.C.I. S.A.U.",
             "sociedad_depositaria": "Banco Comafi S.A.",
             "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/5CF646EA-9262-42FE-BF57-F40AD3F7BF68",
+            "fecha_iso": "2026-12-01"
+        },
+        {
+            "fecha": "1 dic. 2026",
+            "denominacion": "Argenfunds Fondo Común De Inversión Abierto Pymes V",
+            "objeto": "PyMes",
+            "sociedad_gerente": "Argenfunds S.A.",
+            "sociedad_depositaria": "Banco Macro Bansud S.A.",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/2B80E207-7139-47FC-83F0-E8E55DFE2610",
             "fecha_iso": "2026-12-01"
         },
         {
