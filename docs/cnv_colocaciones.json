@@ -1,5 +1,5 @@
 {
-    "fecha_actualizacion": "07/12/2026 13:39:07",
+    "fecha_actualizacion": "08/12/2026 13:23:23",
     "fuente": "https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion",
     "cerrados": [
         {
@@ -189,20 +189,20 @@
         },
         {
             "fecha": "27 nov. 2026",
-            "denominacion": "Bull Market Ahorro Plus",
-            "objeto": "Renta Fija",
-            "sociedad_gerente": "BULL MARKET ASSET MANAGEMENT S.A.",
-            "sociedad_depositaria": "Banco de Valores S.A.",
-            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/68AB276A-17A9-4F8C-80A7-C8907D41740E",
-            "fecha_iso": "2026-11-27"
-        },
-        {
-            "fecha": "27 nov. 2026",
             "denominacion": "Bull Market Táctico Fci",
             "objeto": "Renta Mixta",
             "sociedad_gerente": "BULL MARKET ASSET MANAGEMENT S.A.",
             "sociedad_depositaria": "Banco de Valores S.A.",
             "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/77E80594-9A24-4E53-8645-12B3385981A3",
+            "fecha_iso": "2026-11-27"
+        },
+        {
+            "fecha": "27 nov. 2026",
+            "denominacion": "Bull Market Ahorro Plus",
+            "objeto": "Renta Fija",
+            "sociedad_gerente": "BULL MARKET ASSET MANAGEMENT S.A.",
+            "sociedad_depositaria": "Banco de Valores S.A.",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/68AB276A-17A9-4F8C-80A7-C8907D41740E",
             "fecha_iso": "2026-11-27"
         },
         {
@@ -252,20 +252,20 @@
         },
         {
             "fecha": "4 nov. 2026",
-            "denominacion": "Bavsa Mg Alfa Renta Dólares Balanceado",
-            "objeto": "Renta Mixta",
-            "sociedad_gerente": "BAVSA FONDOS SA",
-            "sociedad_depositaria": "Banco de Valores S.A.",
-            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/9AE64EB3-8B12-4215-BD5F-57303C59271B",
-            "fecha_iso": "2026-11-04"
-        },
-        {
-            "fecha": "4 nov. 2026",
             "denominacion": "Quiron Plus",
             "objeto": "Renta Fija",
             "sociedad_gerente": "QUIRON ASSET MANAGEMENT S.A.",
             "sociedad_depositaria": "Banco Comafi S.A.",
             "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/DD4B50E0-4B77-4615-AFBC-E86AA4A540A8",
+            "fecha_iso": "2026-11-04"
+        },
+        {
+            "fecha": "4 nov. 2026",
+            "denominacion": "Bavsa Mg Alfa Renta Dólares Balanceado",
+            "objeto": "Renta Mixta",
+            "sociedad_gerente": "BAVSA FONDOS SA",
+            "sociedad_depositaria": "Banco de Valores S.A.",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/9AE64EB3-8B12-4215-BD5F-57303C59271B",
             "fecha_iso": "2026-11-04"
         },
         {
