@@ -1,7 +1,7 @@
 {
-    "fecha_actualizacion": "08/12/2026 13:23:18",
+    "fecha_actualizacion": "09/12/2026 15:42:36",
     "archivo_origen": "20261204_Planilla_Diaria_A.xlsx",
-    "resumen_ia": "<p>En el mercado de <b>ARS</b>, Banco Industrial se consolida como el 2° jugador con <b>11,97 billones</b> bajo administración, superando a Banco Comafi (11,72 billones) y acortando distancia frente a Banco de Valores (14,32 billones). No obstante, en términos de pricing, BIND opera con un fee marcadamente inferior (<b>0,057%</b>), ubicándose a casi la mitad de Valores (<b>0,109%</b>) y Comafi (<b>0,127%</b>). En <b>USD</b>, con patrimonios que aún no alcanzan el billón en el sistema, se replica esta asimetría tarifaria: cobramos <b>0,052%</b> frente al 0,102% de Valores y 0,109% de Comafi; mientras que en <b>USB</b> no registramos custodia activa frente al 0,088% y 0,113% de la competencia.</p>\n\n<p><b>Lectura estratégica:</b> Nuestra estrategia de precios se encuentra sustancialmente <b>por debajo del estándar de la industria</b> (descuento del ~48% al ~55% vs. competidores). Si bien este posicionamiento agresivo ha sido efectivo como palanca de captación para desplazar a Comafi en ARS, evidencia una submonetización estructural del volumen custodiado; existe un <b>amplio margen de repricing gradual</b> que permitiría maximizar los ingresos por comisiones sin comprometer la competitividad, considerando que Banco de Valores lidera el mercado con tarifas que duplican las nuestras.</p>",
+    "resumen_ia": "<p><b>Posicionamiento competitivo y volumen:</b> En el segmento <b>ARS</b>, Banco Industrial se consolida en la tercera posición con <b>11.97 billones</b> en AUM, presionando de cerca a Banco Comafi (12.29 billones) y por detrás de Banco de Valores (14.42 billones). En carteras denominadas en <b>USD</b>, los tres competidores operan volúmenes inferiores al billón consolidado, mientras que en <b>USB</b> no registramos actividad frente a Comafi y Valores, quienes sostienen presencia con aranceles del 0.088% y 0.113% respectivamente.</p>\n\n<p><b>Lectura estratégica de pricing:</b> Nuestra estructura de honorarios es marcadamente más agresiva que la del mercado: en <b>ARS</b> operamos a un fee de <b>0.057%</b> (casi la mitad del 0.110% de Valores y 0.127% de Comafi) y en <b>USD</b> a <b>0.052%</b> (frente al ~0.10%-0.11% de los pares). Este posicionamiento ultra competitivo valida una clara estrategia de captación por costo para ganar cuota; no obstante, con un volumen en pesos ya maduro y cercano al segundo puesto, existe un margen estratégico tangible para implementar un repricing gradual que maximice la rentabilidad sin resignar tracción comercial.</p>",
     "fondos": [
         {
             "Fondo": "BAVSA Renta Balanceado IX - Clase A",
@@ -110,6 +110,33 @@
             "Patrimonio": 0.0,
             "Hon_SG": 1.0,
             "Hon_SD": 0.1
+        },
+        {
+            "Fondo": "Gainvest Renta Variable - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 3184844527.29,
+            "Hon_SG": 3.0,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Renta Variable - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 12987531671.59,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Renta Variable - Clase C",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 1.5,
+            "Hon_SD": 0.1452
         },
         {
             "Fondo": "MAF Acciones Argentinas - Clase A",
@@ -665,7 +692,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 2843272640.58,
+            "Patrimonio": 2838854399.52,
             "Hon_SG": 2.15,
             "Hon_SD": 0.095
         },
@@ -701,7 +728,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bull Market Asset Management S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 8794034967.2,
+            "Patrimonio": 8961408115.36,
             "Hon_SG": 3.0,
             "Hon_SD": 0.15
         },
@@ -710,7 +737,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bull Market Asset Management S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 2147314253.13,
+            "Patrimonio": 2190290240.11,
             "Hon_SG": 3.0,
             "Hon_SD": 0.15
         },
@@ -1214,7 +1241,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 42909456643.79,
+            "Patrimonio": 42909456710.49,
             "Hon_SG": 3.145,
             "Hon_SD": 0.555
         },
@@ -1223,7 +1250,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 25279284722.69,
+            "Patrimonio": 25279284722.7,
             "Hon_SG": 2.125,
             "Hon_SD": 0.375
         },
@@ -1241,7 +1268,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 29441965132.28,
+            "Patrimonio": 29441965685.96,
             "Hon_SG": 3.145,
             "Hon_SD": 0.555
         },
@@ -1363,6 +1390,15 @@
             "Hon_SD": 0.363
         },
         {
+            "Fondo": "Lombard Acciones Lideres",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Patagonia Inversora S.A.U. S.G.F.C.I.",
+            "Sociedad_Depositaria": "Banco Patagonia S.A.",
+            "Patrimonio": 10615159662.15,
+            "Hon_SG": 2.8,
+            "Hon_SD": 0.7
+        },
+        {
             "Fondo": "Lombard Acciones Lideres - Clase A",
             "Moneda": "ARS",
             "Sociedad_Gerente": "Patagonia Inversora S.A.U. S.G.F.C.I.",
@@ -1379,6 +1415,15 @@
             "Patrimonio": 4168001351.41,
             "Hon_SG": 2.8,
             "Hon_SD": 0.7
+        },
+        {
+            "Fondo": "Max Acciones Argentinas - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 1230011688.27,
+            "Hon_SG": 3.33,
+            "Hon_SD": 0.13
         },
         {
             "Fondo": "Max Acciones Argentinas - Clase A",
@@ -1736,7 +1781,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 138115981829.3,
+            "Patrimonio": 138116003563.1,
             "Hon_SG": 0.9719,
             "Hon_SD": 2.9881
         },
@@ -1781,7 +1826,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 88400472525.19,
+            "Patrimonio": 88400520360.33,
             "Hon_SG": 0.9719,
             "Hon_SD": 2.9881
         },
@@ -2096,7 +2141,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "BBVA Asset Management Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "BBVA Argentina S.A.",
-            "Patrimonio": 14625129451.31,
+            "Patrimonio": 14625129449.48,
             "Hon_SG": 3.43,
             "Hon_SD": 0.121
         },
@@ -2105,7 +2150,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "BBVA Asset Management Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "BBVA Argentina S.A.",
-            "Patrimonio": 7067491052.43,
+            "Patrimonio": 7067491052.44,
             "Hon_SG": 1.9,
             "Hon_SD": 0.121
         },
@@ -3617,7 +3662,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bull Market Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 1194551539.81,
+            "Patrimonio": 1176918815.49,
             "Hon_SG": 2.5,
             "Hon_SD": 0.15
         },
@@ -3626,7 +3671,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bull Market Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 16139293936.04,
+            "Patrimonio": 16186616871.69,
             "Hon_SG": 1.8,
             "Hon_SD": 0.15
         },
@@ -4175,7 +4220,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Consultatio Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 10763124637.32,
+            "Patrimonio": 10778295630.02,
             "Hon_SG": 2.75,
             "Hon_SD": 0.115
         },
@@ -4184,7 +4229,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Consultatio Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 123030504657.85,
+            "Patrimonio": 123203182932.65,
             "Hon_SG": 2.0,
             "Hon_SD": 0.115
         },
@@ -4472,7 +4517,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 338703996223.67,
+            "Patrimonio": 338704004553.24,
             "Hon_SG": 2.5075,
             "Hon_SD": 0.4425
         },
@@ -4481,7 +4526,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 195385000053.69,
+            "Patrimonio": 195385001069.14,
             "Hon_SG": 2.04,
             "Hon_SD": 0.36
         },
@@ -4490,7 +4535,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 275123022821.04,
+            "Patrimonio": 275123022912.03,
             "Hon_SG": 1.7,
             "Hon_SD": 0.3
         },
@@ -4499,7 +4544,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 329794655568.42,
+            "Patrimonio": 329794657383.96,
             "Hon_SG": 2.5075,
             "Hon_SD": 0.4425
         },
@@ -4508,7 +4553,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 154015571234.88,
+            "Patrimonio": 154015571307.34,
             "Hon_SG": 2.04,
             "Hon_SD": 0.36
         },
@@ -4517,7 +4562,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 324347924719.82,
+            "Patrimonio": 324347924735.84,
             "Hon_SG": 1.7,
             "Hon_SD": 0.3
         },
@@ -4571,7 +4616,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 1489762529.35,
+            "Patrimonio": 1490178707.2,
             "Hon_SG": 2.4,
             "Hon_SD": 0.1
         },
@@ -4580,7 +4625,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 29851896285.6,
+            "Patrimonio": 29949697618.32,
             "Hon_SG": 2.15,
             "Hon_SD": 0.1
         },
@@ -4589,7 +4634,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 773534561.49,
+            "Patrimonio": 776095411.25,
             "Hon_SG": 0.9,
             "Hon_SD": 0.1
         },
@@ -4619,6 +4664,33 @@
             "Patrimonio": 0.0,
             "Hon_SG": 0.0,
             "Hon_SD": 0.0
+        },
+        {
+            "Fondo": "Gainvest FF - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 20698047050.02,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest FF - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 141014643119.86,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest FF - Clase C",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 4450847004.62,
+            "Hon_SG": 1.0,
+            "Hon_SD": 0.1452
         },
         {
             "Fondo": "Gainvest Renta Fija - Clase A",
@@ -4900,6 +4972,15 @@
             "Hon_SD": 0.16
         },
         {
+            "Fondo": "Lombard Capital",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Patagonia Inversora S.A.U. S.G.F.C.I.",
+            "Sociedad_Depositaria": "Banco Patagonia S.A.",
+            "Patrimonio": 53749507838.38,
+            "Hon_SG": 2.24,
+            "Hon_SD": 0.56
+        },
+        {
             "Fondo": "Lombard Capital - Clase A",
             "Moneda": "ARS",
             "Sociedad_Gerente": "Patagonia Inversora S.A.U. S.G.F.C.I.",
@@ -5071,6 +5152,15 @@
             "Hon_SD": 0.13
         },
         {
+            "Fondo": "Max Ahorro Pesos - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 4528874047.38,
+            "Hon_SG": 2.3,
+            "Hon_SD": 0.13
+        },
+        {
             "Fondo": "Max Ahorro Pesos - Clase B",
             "Moneda": "ARS",
             "Sociedad_Gerente": "Max Capital Asset Management S.A.",
@@ -5105,6 +5195,24 @@
             "Patrimonio": 2173.43,
             "Hon_SG": 2.3,
             "Hon_SD": 0.13
+        },
+        {
+            "Fondo": "Max Ahorro Pesos - Clase E Ley N° 27.743",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 2173.43,
+            "Hon_SG": 2.3,
+            "Hon_SD": 0.13
+        },
+        {
+            "Fondo": "Max Dinamico I - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
         },
         {
             "Fondo": "Max Dinamico I - Clase A",
@@ -5152,6 +5260,15 @@
             "Hon_SD": 0.13
         },
         {
+            "Fondo": "Max Dinamico II - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 3897712955.55,
+            "Hon_SG": 2.08,
+            "Hon_SD": 0.13
+        },
+        {
             "Fondo": "Max Dinamico II - Clase B",
             "Moneda": "ARS",
             "Sociedad_Gerente": "Max Capital Asset Management S.A.",
@@ -5188,6 +5305,24 @@
             "Hon_SD": 0.13
         },
         {
+            "Fondo": "Max Dinamico II - Clase E Ley N° 27.743",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 1852.06,
+            "Hon_SG": 2.08,
+            "Hon_SD": 0.13
+        },
+        {
+            "Fondo": "Max Dinamico V - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
             "Fondo": "Max Dinamico V - Clase A",
             "Moneda": "ARS",
             "Sociedad_Gerente": "Max Capital Asset Management S.A.",
@@ -5222,6 +5357,24 @@
             "Patrimonio": 20153915873.84,
             "Hon_SG": 2.379,
             "Hon_SD": 0.1
+        },
+        {
+            "Fondo": "Max Dinamico V - Clase D",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 20153915873.84,
+            "Hon_SG": 2.379,
+            "Hon_SD": 0.1
+        },
+        {
+            "Fondo": "Max Estrategico V - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
         },
         {
             "Fondo": "Max Estrategico V - Clase A",
@@ -5269,6 +5422,15 @@
             "Hon_SD": 0.0
         },
         {
+            "Fondo": "Max Multigestión I - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
             "Fondo": "Max Multigestión I - Clase B",
             "Moneda": "ARS",
             "Sociedad_Gerente": "Max Capital Asset Management S.A.",
@@ -5294,6 +5456,15 @@
             "Patrimonio": 74137397251.84,
             "Hon_SG": 0.55,
             "Hon_SD": 0.1
+        },
+        {
+            "Fondo": "Max Multigestión II - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
         },
         {
             "Fondo": "Max Multigestión II - Clase A",
@@ -6182,7 +6353,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 953380611287.61,
+            "Patrimonio": 953382193949.85,
             "Hon_SG": 0.7319,
             "Hon_SD": 2.2681
         },
@@ -6817,6 +6988,42 @@
             "Hon_SD": 0.1
         },
         {
+            "Fondo": "BAVSA Renta Balanceado VIII - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "BAVSA Fondos S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 8429924712.3,
+            "Hon_SG": 0.7,
+            "Hon_SD": 0.1
+        },
+        {
+            "Fondo": "BAVSA Renta Balanceado VIII - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "BAVSA Fondos S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 803759312.2,
+            "Hon_SG": 2.0,
+            "Hon_SD": 0.1
+        },
+        {
+            "Fondo": "BAVSA Renta Balanceado VIII - Clase C",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "BAVSA Fondos S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 2806128956.67,
+            "Hon_SG": 1.5,
+            "Hon_SD": 0.1
+        },
+        {
+            "Fondo": "BAVSA Renta Balanceado VIII - Clase D",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "BAVSA Fondos S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 1.9,
+            "Hon_SD": 0.1
+        },
+        {
             "Fondo": "Bell BAVSA Renta Plus - Clase A",
             "Moneda": "ARS",
             "Sociedad_Gerente": "BAVSA Fondos S.A.",
@@ -6929,7 +7136,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Consultatio Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 10680112.11,
+            "Patrimonio": 10684583.83,
             "Hon_SG": 0.305,
             "Hon_SD": 0.115
         },
@@ -6938,7 +7145,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Consultatio Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 20624640287.85,
+            "Patrimonio": 20633275716.74,
             "Hon_SG": 0.305,
             "Hon_SD": 0.115
         },
@@ -7177,6 +7384,42 @@
             "Hon_SD": 0.121
         },
         {
+            "Fondo": "Gainvest Crecimiento II - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 5.0,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Crecimiento II - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 61754820392.99,
+            "Hon_SG": 5.0,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Crecimiento III - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.7,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Crecimiento III - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 21440970951.13,
+            "Hon_SG": 0.7,
+            "Hon_SD": 0.1452
+        },
+        {
             "Fondo": "Lombard Ahorro Plus - Clase A",
             "Moneda": "ARS",
             "Sociedad_Gerente": "Patagonia Inversora S.A.U. S.G.F.C.I.",
@@ -7193,6 +7436,24 @@
             "Patrimonio": 33637249479.62,
             "Hon_SG": 0.32,
             "Hon_SD": 0.08
+        },
+        {
+            "Fondo": "Lombard Ahorro Plus - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Patagonia Inversora S.A.U. S.G.F.C.I.",
+            "Sociedad_Depositaria": "Banco Patagonia S.A.",
+            "Patrimonio": 33637249479.62,
+            "Hon_SG": 0.32,
+            "Hon_SD": 0.08
+        },
+        {
+            "Fondo": "Max Dinamico III - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
         },
         {
             "Fondo": "Max Dinamico III - Clase A",
@@ -8063,7 +8324,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bull Market Asset Management S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 67130607805.26,
+            "Patrimonio": 67237309116.95,
             "Hon_SG": 1.0,
             "Hon_SD": 0.15
         },
@@ -8342,7 +8603,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 89975821302.05,
+            "Patrimonio": 89975822898.16,
             "Hon_SG": 2.5075,
             "Hon_SD": 0.4425
         },
@@ -8351,7 +8612,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 31676532247.19,
+            "Patrimonio": 31676532292.61,
             "Hon_SG": 2.125,
             "Hon_SD": 0.375
         },
@@ -8408,6 +8669,15 @@
             "Patrimonio": 63762552170.81,
             "Hon_SG": 1.25,
             "Hon_SD": 0.15
+        },
+        {
+            "Fondo": "Lombard Renta Fija",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Patagonia Inversora S.A.U. S.G.F.C.I.",
+            "Sociedad_Depositaria": "Banco Patagonia S.A.",
+            "Patrimonio": 5669617510.04,
+            "Hon_SG": 2.24,
+            "Hon_SD": 0.56
         },
         {
             "Fondo": "Lombard Renta Fija - Clase A",
@@ -8846,7 +9116,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 419310081318.85,
+            "Patrimonio": 419310341287.45,
             "Hon_SG": 0.7319,
             "Hon_SD": 2.2681
         },
@@ -10556,7 +10826,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bull Market Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 5288406033.43,
+            "Patrimonio": 5303693742.63,
             "Hon_SG": 2.25,
             "Hon_SD": 0.15
         },
@@ -10565,7 +10835,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bull Market Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 9380079236.4,
+            "Patrimonio": 9420001666.03,
             "Hon_SG": 2.0,
             "Hon_SD": 0.15
         },
@@ -10592,7 +10862,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bull Market Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 221681047857.58,
+            "Patrimonio": 106319910779.93,
             "Hon_SG": 2.5,
             "Hon_SD": 0.15
         },
@@ -10610,7 +10880,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bull Market Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 35375851461.08,
+            "Patrimonio": 38680533153.75,
             "Hon_SG": 1.3,
             "Hon_SD": 0.15
         },
@@ -10628,8 +10898,26 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bull Market Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 5110825743.19,
+            "Patrimonio": 5134999870.82,
             "Hon_SG": 1.5,
+            "Hon_SD": 0.15
+        },
+        {
+            "Fondo": "Bull Market Ahorro Pesos - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Bull Market Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.15
+        },
+        {
+            "Fondo": "Bull Market Ahorro Pesos - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Bull Market Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 106319910779.93,
+            "Hon_SG": 2.5,
             "Hon_SD": 0.15
         },
         {
@@ -10637,7 +10925,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bull Market Asset Management S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 999.62,
+            "Patrimonio": 1999.56,
             "Hon_SG": 2.3,
             "Hon_SD": 0.15
         },
@@ -10673,7 +10961,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bull Market Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 87051375711.6,
+            "Patrimonio": 87096738286.29,
             "Hon_SG": 3.5,
             "Hon_SD": 0.15
         },
@@ -10691,7 +10979,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bull Market Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 126852391778.34,
+            "Patrimonio": 62455671724.69,
             "Hon_SG": 2.5,
             "Hon_SD": 0.15
         },
@@ -11105,7 +11393,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Consultatio Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 27615813937.01,
+            "Patrimonio": 27637035114.33,
             "Hon_SG": 1.3,
             "Hon_SD": 0.115
         },
@@ -11438,7 +11726,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "BBVA Asset Management Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "BBVA Argentina S.A.",
-            "Patrimonio": 4982656985.51,
+            "Patrimonio": 4982656984.94,
             "Hon_SG": 2.879,
             "Hon_SD": 0.121
         },
@@ -11447,7 +11735,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "BBVA Asset Management Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "BBVA Argentina S.A.",
-            "Patrimonio": 82800309430.31,
+            "Patrimonio": 82800309430.28,
             "Hon_SG": 2.229,
             "Hon_SD": 0.121
         },
@@ -11492,7 +11780,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 28648520133.06,
+            "Patrimonio": 28648520212.47,
             "Hon_SG": 2.5075,
             "Hon_SD": 0.4425
         },
@@ -11528,7 +11816,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 128770045549.21,
+            "Patrimonio": 128770046203.45,
             "Hon_SG": 2.5075,
             "Hon_SD": 0.4425
         },
@@ -11537,7 +11825,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 48326792718.04,
+            "Patrimonio": 48326792728.72,
             "Hon_SG": 2.125,
             "Hon_SD": 0.375
         },
@@ -11546,7 +11834,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 139014440239.58,
+            "Patrimonio": 139014440239.59,
             "Hon_SG": 1.87,
             "Hon_SD": 0.33
         },
@@ -11897,7 +12185,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 570086100.55,
+            "Patrimonio": 572805279.42,
             "Hon_SG": 2.75,
             "Hon_SD": 0.1
         },
@@ -11906,7 +12194,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 7019852239.2,
+            "Patrimonio": 7053383697.31,
             "Hon_SG": 2.5,
             "Hon_SD": 0.1
         },
@@ -11915,7 +12203,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 155595992.73,
+            "Patrimonio": 156346080.87,
             "Hon_SG": 0.9,
             "Hon_SD": 0.1
         },
@@ -11924,7 +12212,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 2223.43,
+            "Patrimonio": 2229.13,
             "Hon_SG": 2.9,
             "Hon_SD": 0.1
         },
@@ -11933,7 +12221,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 2277.7,
+            "Patrimonio": 2283.55,
             "Hon_SG": 2.65,
             "Hon_SD": 0.1
         },
@@ -11942,9 +12230,99 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 21902709591.88,
+            "Patrimonio": 21920662576.62,
             "Hon_SG": 1.9,
             "Hon_SD": 0.1
+        },
+        {
+            "Fondo": "Gainvest Balanceado - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 4213967047.86,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Balanceado - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 10937983929.6,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Balanceado - Clase C",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Balanceado - Clase Ley N° 27.743",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.0
+        },
+        {
+            "Fondo": "Gainvest Balanceado IV - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
+            "Fondo": "Gainvest Balanceado IV - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 110920.35,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
+            "Fondo": "Gainvest Balanceado IV - Clase C",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
+            "Fondo": "Gainvest Balanceado VIII - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.65,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Balanceado VIII - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 11699245827.86,
+            "Hon_SG": 0.65,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Balanceado VIII - Clase C",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.65,
+            "Hon_SD": 0.1452
         },
         {
             "Fondo": "Gainvest Capital - Clase A",
@@ -11963,6 +12341,132 @@
             "Patrimonio": 2093449.84,
             "Hon_SG": 2.0,
             "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Capital II - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
+            "Fondo": "Gainvest Capital II - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 34832937769.9,
+            "Hon_SG": 0.4,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Renta Fija Dolares - Clase E",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 2.0,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Renta Fija Dolares - Clase F",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 2.0,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Renta Fija Plus - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 2291410324.19,
+            "Hon_SG": 1.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Renta Fija Plus - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 4910266510.65,
+            "Hon_SG": 1.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Renta Fija Plus - Clase C",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 1.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Renta Fija Proteccion Plus - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 32730093187.6,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Renta Fija Proteccion Plus - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 3331019876.06,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Renta Fija Proteccion Plus - Clase C",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Renta Fija Proteccion Plus - Clase D",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Renta Fija Proteccion Plus - Clase E",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Renta Fija Proteccion Plus - Clase F",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Renta Fija Proteccion Plus - Clase Ley N° 27.743",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.0
         },
         {
             "Fondo": "Galileo Blend - Clase A",
@@ -12253,6 +12757,15 @@
             "Hon_SD": 0.121
         },
         {
+            "Fondo": "Lombard Abierto Plus",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Patagonia Inversora S.A.U. S.G.F.C.I.",
+            "Sociedad_Depositaria": "Banco Patagonia S.A.",
+            "Patrimonio": 22237940435.14,
+            "Hon_SG": 2.24,
+            "Hon_SD": 0.56
+        },
+        {
             "Fondo": "Lombard Abierto Plus - Clase A",
             "Moneda": "ARS",
             "Sociedad_Gerente": "Patagonia Inversora S.A.U. S.G.F.C.I.",
@@ -12343,6 +12856,15 @@
             "Hon_SD": 0.13
         },
         {
+            "Fondo": "Max Cobertura - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 1871953360.32,
+            "Hon_SG": 2.45,
+            "Hon_SD": 0.13
+        },
+        {
             "Fondo": "Max Cobertura - Clase B",
             "Moneda": "ARS",
             "Sociedad_Gerente": "Max Capital Asset Management S.A.",
@@ -12377,6 +12899,24 @@
             "Patrimonio": 1816.93,
             "Hon_SG": 2.45,
             "Hon_SD": 0.13
+        },
+        {
+            "Fondo": "Max Cobertura - Clase E Ley N° 27.743",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 1816.93,
+            "Hon_SG": 2.45,
+            "Hon_SD": 0.13
+        },
+        {
+            "Fondo": "Max Dinamico IV - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
         },
         {
             "Fondo": "Max Dinamico IV - Clase A",
@@ -12424,6 +12964,15 @@
             "Hon_SD": 0.0
         },
         {
+            "Fondo": "Max Estrategico II - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
             "Fondo": "Max Estrategico II - Clase B",
             "Moneda": "ARS",
             "Sociedad_Gerente": "Max Capital Asset Management S.A.",
@@ -12460,6 +13009,15 @@
             "Hon_SD": 0.13
         },
         {
+            "Fondo": "Max Renta Fija - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 1516716708.17,
+            "Hon_SG": 2.45,
+            "Hon_SD": 0.13
+        },
+        {
             "Fondo": "Max Renta Fija - Clase B",
             "Moneda": "ARS",
             "Sociedad_Gerente": "Max Capital Asset Management S.A.",
@@ -12484,6 +13042,15 @@
             "Sociedad_Depositaria": "Banco Comafi S.A.",
             "Patrimonio": 0.0,
             "Hon_SG": 1.25,
+            "Hon_SD": 0.13
+        },
+        {
+            "Fondo": "Max Renta Fija - Clase E Ley N° 27.743",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 96279086.09,
+            "Hon_SG": 2.45,
             "Hon_SD": 0.13
         },
         {
@@ -13256,7 +13823,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Supervielle Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Supervielle S.A.",
-            "Patrimonio": 7382794644.0,
+            "Patrimonio": 7362794644.01,
             "Hon_SG": 2.024,
             "Hon_SD": 0.176
         },
@@ -14048,7 +14615,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 88230061717.16,
+            "Patrimonio": 88233950556.84,
             "Hon_SG": 0.7319,
             "Hon_SD": 2.2681
         },
@@ -14093,7 +14660,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 245560399566.38,
+            "Patrimonio": 245560939501.24,
             "Hon_SG": 0.7319,
             "Hon_SD": 2.2681
         },
@@ -14953,6 +15520,42 @@
             "Hon_SD": 0.11
         },
         {
+            "Fondo": "Alycbur Renta Dólar - Clase A",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "MEGA QM S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
+            "Fondo": "Alycbur Renta Dólar - Clase B",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "MEGA QM S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 986.87,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
+            "Fondo": "Alycbur Renta Dólar - Clase C",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "MEGA QM S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
+            "Fondo": "Alycbur Renta Dólar - Clase Ley N° 27.743",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "MEGA QM S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
             "Fondo": "Argenfunds Ahorro Pesos - Clase C",
             "Moneda": "USD",
             "Sociedad_Gerente": "Argenfunds S.A.",
@@ -15047,7 +15650,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 416140282.61,
+            "Patrimonio": 418149963.02,
             "Hon_SG": 0.65,
             "Hon_SD": 0.095
         },
@@ -15056,7 +15659,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 30227713.78,
+            "Patrimonio": 30448486.04,
             "Hon_SG": 0.6,
             "Hon_SD": 0.095
         },
@@ -15248,6 +15851,15 @@
             "Patrimonio": 0.0,
             "Hon_SG": 0.9,
             "Hon_SD": 0.0968
+        },
+        {
+            "Fondo": "Delta Ahorro Dolares - Clase B",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "Delta Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 3903446.27,
+            "Hon_SG": 0.5,
+            "Hon_SD": 0.0908
         },
         {
             "Fondo": "Delta Ahorro Plus - Clase F",
@@ -16114,6 +16726,24 @@
             "Hon_SD": 0.0908
         },
         {
+            "Fondo": "Gainvest Estrategia IV - Clase A",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 1.4,
+            "Hon_SD": 0.121
+        },
+        {
+            "Fondo": "Gainvest Estrategia IV - Clase B",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 13979954.95,
+            "Hon_SG": 1.4,
+            "Hon_SD": 0.121
+        },
+        {
             "Fondo": "Novus Ahorro Dólares - Clase A",
             "Moneda": "USD",
             "Sociedad_Gerente": "Novus Asset Management S.A.",
@@ -16496,7 +17126,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 29495246.83,
+            "Patrimonio": 29478879.54,
             "Hon_SG": 1.2,
             "Hon_SD": 0.095
         },
@@ -17037,6 +17667,24 @@
             "Sociedad_Gerente": "Provinfondos S.A.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Provincia de Buenos Aires",
             "Patrimonio": 0.0,
+            "Hon_SG": 0.4,
+            "Hon_SD": 0.1
+        },
+        {
+            "Fondo": "1822 Raices Dólares Plus - Clase B Art. 11 Decreto 99/2019 y mod",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "Provinfondos S.A.S.G.F.C.I.",
+            "Sociedad_Depositaria": "Banco Provincia de Buenos Aires",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.4,
+            "Hon_SD": 0.1
+        },
+        {
+            "Fondo": "1822 Raices Dólares Plus - Clase B Ley N° 27.743",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "Provinfondos S.A.S.G.F.C.I.",
+            "Sociedad_Depositaria": "Banco Provincia de Buenos Aires",
+            "Patrimonio": 102718.71,
             "Hon_SG": 0.4,
             "Hon_SD": 0.1
         },
@@ -17990,7 +18638,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Bull Market Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 13259981.04,
+            "Patrimonio": 13308049.23,
             "Hon_SG": 1.0,
             "Hon_SD": 0.15
         },
@@ -17999,7 +18647,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Bull Market Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 1691457.99,
+            "Patrimonio": 1697154.0,
             "Hon_SG": 1.0,
             "Hon_SD": 0.15
         },
@@ -18017,7 +18665,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Bull Market Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 50499147.35,
+            "Patrimonio": 24587506.33,
             "Hon_SG": 1.5,
             "Hon_SD": 0.15
         },
@@ -18458,7 +19106,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 226450626.99,
+            "Patrimonio": 226450637.65,
             "Hon_SG": 0.85,
             "Hon_SD": 0.15
         },
@@ -18467,7 +19115,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 147122971.99,
+            "Patrimonio": 147123069.3,
             "Hon_SG": 0.7225,
             "Hon_SD": 0.1275
         },
@@ -18476,7 +19124,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 135404953.49,
+            "Patrimonio": 135404961.97,
             "Hon_SG": 0.595,
             "Hon_SD": 0.105
         },
@@ -18539,7 +19187,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 22264517.98,
+            "Patrimonio": 22528914.64,
             "Hon_SG": 0.4,
             "Hon_SD": 0.1
         },
@@ -18548,7 +19196,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 6785647.16,
+            "Patrimonio": 6776607.5,
             "Hon_SG": 0.3,
             "Hon_SD": 0.1
         },
@@ -18557,7 +19205,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 1697421.68,
+            "Patrimonio": 1697518.3,
             "Hon_SG": 0.3,
             "Hon_SD": 0.1
         },
@@ -18566,7 +19214,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 102044.63,
+            "Patrimonio": 102050.35,
             "Hon_SG": 0.3,
             "Hon_SD": 0.1
         },
@@ -18575,7 +19223,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 1200797.2,
+            "Patrimonio": 1203413.13,
             "Hon_SG": 0.9,
             "Hon_SD": 0.1
         },
@@ -18584,7 +19232,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 726232.3,
+            "Patrimonio": 726634.98,
             "Hon_SG": 0.9,
             "Hon_SD": 0.1
         },
@@ -18593,7 +19241,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 190002.07,
+            "Patrimonio": 190107.53,
             "Hon_SG": 0.9,
             "Hon_SD": 0.1
         },
@@ -18605,6 +19253,78 @@
             "Patrimonio": 0.0,
             "Hon_SG": 0.9,
             "Hon_SD": 0.1
+        },
+        {
+            "Fondo": "Gainvest Balanceado - Clase D",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Balanceado - Clase E",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Balanceado - Clase F",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Renta Fija Dolares - Clase A",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 55699451.28,
+            "Hon_SG": 2.0,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Renta Fija Dolares - Clase B",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 56.71,
+            "Hon_SG": 2.0,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Renta Fija Dolares - Clase C",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 2.0,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Renta Fija Dolares - Clase G",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Renta Fija Dolares - Clase Ley N° 27.743",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 2.0,
+            "Hon_SD": 0.0
         },
         {
             "Fondo": "Galileo Estrategia - Clase C",
@@ -18904,6 +19624,15 @@
             "Hon_SD": 0.11
         },
         {
+            "Fondo": "Max Renta Fija Dolares - Clase A",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 49171794.69,
+            "Hon_SG": 1.37,
+            "Hon_SD": 0.11
+        },
+        {
             "Fondo": "Max Renta Fija Dolares - Clase B",
             "Moneda": "USD",
             "Sociedad_Gerente": "Max Capital Asset Management S.A.",
@@ -18928,6 +19657,15 @@
             "Sociedad_Depositaria": "Banco Comafi S.A.",
             "Patrimonio": 429261.13,
             "Hon_SG": 0.87,
+            "Hon_SD": 0.11
+        },
+        {
+            "Fondo": "Max Renta Fija Dolares - Clase E Ley N° 27.743",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 447356.14,
+            "Hon_SG": 1.37,
             "Hon_SD": 0.11
         },
         {
@@ -19100,6 +19838,24 @@
             "Patrimonio": 0.0,
             "Hon_SG": 0.0,
             "Hon_SD": 0.0
+        },
+        {
+            "Fondo": "Parakeet Balanced Fund III - Clase A",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "Parakeet S.G.F.C.I.S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 3427556.91,
+            "Hon_SG": 1.2,
+            "Hon_SD": 0.11
+        },
+        {
+            "Fondo": "Parakeet Balanced Fund III - Clase B",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "Parakeet S.G.F.C.I.S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 50862.6,
+            "Hon_SG": 0.4,
+            "Hon_SD": 0.11
         },
         {
             "Fondo": "Parakeet Cobalto Advanced Strategy Fund - Clase A",
@@ -19741,6 +20497,24 @@
             "Hon_SD": 0.121
         },
         {
+            "Fondo": "Gainvest Estrategia I - Clase A",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
+            "Fondo": "Gainvest Estrategia I - Clase B",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 4794443.53,
+            "Hon_SG": 0.75,
+            "Hon_SD": 0.1452
+        },
+        {
             "Fondo": "Galileo Income - Clase A",
             "Moneda": "USD",
             "Sociedad_Gerente": "Delta Asset Management S.A.",
@@ -19847,6 +20621,24 @@
             "Patrimonio": 1224189.01,
             "Hon_SG": 0.8,
             "Hon_SD": 0.15
+        },
+        {
+            "Fondo": "Gainvest Global I - Clase A",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 7659014.7,
+            "Hon_SG": 1.4,
+            "Hon_SD": 0.121
+        },
+        {
+            "Fondo": "Gainvest Global I - Clase B",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 12396984.78,
+            "Hon_SG": 1.0,
+            "Hon_SD": 0.121
         },
         {
             "Fondo": "Stonex Global I - Clase A",
@@ -20389,6 +21181,15 @@
             "Hon_SD": 0.11
         },
         {
+            "Fondo": "Max Renta Fija Latam - Clase A",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 194844.49,
+            "Hon_SG": 0.6,
+            "Hon_SD": 0.11
+        },
+        {
             "Fondo": "Max Renta Fija Latam - Clase B",
             "Moneda": "USD",
             "Sociedad_Gerente": "Max Capital Asset Management S.A.",
@@ -20413,6 +21214,15 @@
             "Sociedad_Depositaria": "Banco Comafi S.A.",
             "Patrimonio": 2663712.45,
             "Hon_SG": 0.4,
+            "Hon_SD": 0.11
+        },
+        {
+            "Fondo": "Max Renta Fija Latam - Clase E N° 27.743",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 422973.04,
+            "Hon_SG": 0.6,
             "Hon_SD": 0.11
         },
         {
@@ -20735,7 +21545,7 @@
             "Moneda": "USB",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 11574247.74,
+            "Patrimonio": 11574247.75,
             "Hon_SG": 0.4274,
             "Hon_SD": 0.4726
         },
@@ -21185,7 +21995,7 @@
             "Moneda": "USB",
             "Sociedad_Gerente": "Consultatio Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 1912802.96,
+            "Patrimonio": 1912367.64,
             "Hon_SG": 0.54,
             "Hon_SD": 0.115
         },
@@ -21194,7 +22004,7 @@
             "Moneda": "USB",
             "Sociedad_Gerente": "Consultatio Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 34137720.46,
+            "Patrimonio": 34129951.24,
             "Hon_SG": 0.54,
             "Hon_SD": 0.115
         },
@@ -21658,6 +22468,24 @@
             "Hon_SD": 0.15
         },
         {
+            "Fondo": "Axis Estrategia 23 - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Axis S.G.F.C.I.S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 1071437344.78,
+            "Hon_SG": 1.88,
+            "Hon_SD": 0.15
+        },
+        {
+            "Fondo": "Axis Estrategia 23 - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Axis S.G.F.C.I.S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 10948277945.01,
+            "Hon_SG": 1.88,
+            "Hon_SD": 0.15
+        },
+        {
             "Fondo": "Axis Estrategia 24 - Clase A",
             "Moneda": "ARS",
             "Sociedad_Gerente": "Axis S.G.F.C.I.S.A.",
@@ -21863,6 +22691,33 @@
             "Patrimonio": 537620.56,
             "Hon_SG": 1.9,
             "Hon_SD": 0.115
+        },
+        {
+            "Fondo": "Gainvest Global II - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 10985615667.42,
+            "Hon_SG": 0.6,
+            "Hon_SD": 0.121
+        },
+        {
+            "Fondo": "Gainvest Global II - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 13269051646.55,
+            "Hon_SG": 0.6,
+            "Hon_SD": 0.121
+        },
+        {
+            "Fondo": "Lombard Pesos Plus",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Patagonia Inversora S.A.U. S.G.F.C.I.",
+            "Sociedad_Depositaria": "Banco Patagonia S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.384,
+            "Hon_SD": 0.096
         },
         {
             "Fondo": "Lombard Pesos Plus - Clase A",
@@ -22418,7 +23273,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 2545776312.84,
+            "Patrimonio": 2494161090.51,
             "Hon_SG": 2.0,
             "Hon_SD": 0.1
         },
@@ -22427,7 +23282,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 1068.39,
+            "Patrimonio": 1072.08,
             "Hon_SG": 2.0,
             "Hon_SD": 0.1
         },
@@ -22436,7 +23291,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 1070.51,
+            "Patrimonio": 1074.21,
             "Hon_SG": 2.0,
             "Hon_SD": 0.1
         },
@@ -23042,6 +23897,24 @@
             "Patrimonio": 23722673837.6,
             "Hon_SG": 0.5625,
             "Hon_SD": 0.0625
+        },
+        {
+            "Fondo": "Pionero Multiestrategia Plus - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
+            "Sociedad_Depositaria": "Banco Macro S.A.",
+            "Patrimonio": 125537183.0,
+            "Hon_SG": 1.8,
+            "Hon_SD": 0.2
+        },
+        {
+            "Fondo": "Pionero Multiestrategia Plus - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
+            "Sociedad_Depositaria": "Banco Macro S.A.",
+            "Patrimonio": 1351210610.94,
+            "Hon_SG": 1.8,
+            "Hon_SD": 0.2
         },
         {
             "Fondo": "Pionero Soja - Clase A",
@@ -23813,7 +24686,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 7282930412.93,
+            "Patrimonio": 7340922361.16,
             "Hon_SG": 3.0,
             "Hon_SD": 0.1
         },
@@ -23831,7 +24704,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 6998247.82,
+            "Patrimonio": 7040503.53,
             "Hon_SG": 3.0,
             "Hon_SD": 0.1
         },
@@ -25010,7 +25883,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Axis S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 2540308260.23,
+            "Patrimonio": 2510308260.23,
             "Hon_SG": 2.75,
             "Hon_SD": 0.15
         },
@@ -25019,7 +25892,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Axis S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 7162360380.76,
+            "Patrimonio": 7192360380.77,
             "Hon_SG": 2.75,
             "Hon_SD": 0.15
         },
@@ -26086,6 +26959,249 @@
             "Hon_SD": 0.1815
         },
         {
+            "Fondo": "Gainvest Balanceado II - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
+            "Fondo": "Gainvest Balanceado II - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 21375.14,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
+            "Fondo": "Gainvest Balanceado II - Clase C",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
+            "Fondo": "Gainvest Balanceado III - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Balanceado III - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 16945999367.01,
+            "Hon_SG": 0.8,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Balanceado III - Clase C",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Balanceado V - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
+            "Fondo": "Gainvest Balanceado V - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 10917871649.44,
+            "Hon_SG": 0.8,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Balanceado V - Clase C",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
+            "Fondo": "Gainvest Balanceado VI - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.8,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Balanceado VI - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 17895609899.59,
+            "Hon_SG": 0.8,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Balanceado VI - Clase C",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.8,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Balanceado VII - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Balanceado VII - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 13252154198.95,
+            "Hon_SG": 0.55,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Balanceado VII - Clase C",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Capital III - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 4078430040.59,
+            "Hon_SG": 1.0,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Capital III - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 32797952629.1,
+            "Hon_SG": 1.0,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Global V - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 4989700973.71,
+            "Hon_SG": 3.0,
+            "Hon_SD": 0.1573
+        },
+        {
+            "Fondo": "Gainvest Global V - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 3437926852.15,
+            "Hon_SG": 3.0,
+            "Hon_SD": 0.1573
+        },
+        {
+            "Fondo": "Gainvest Global V - Clase C",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 2.0,
+            "Hon_SD": 0.1573
+        },
+        {
+            "Fondo": "Gainvest Global V - Clase Ley N° 27.743",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 3.0,
+            "Hon_SD": 0.0
+        },
+        {
+            "Fondo": "Gainvest Global VI - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 1.3,
+            "Hon_SD": 0.1573
+        },
+        {
+            "Fondo": "Gainvest Global VI - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 39402095078.01,
+            "Hon_SG": 1.3,
+            "Hon_SD": 0.1573
+        },
+        {
+            "Fondo": "Gainvest Global VI - Clase C",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 1.3,
+            "Hon_SD": 0.1573
+        },
+        {
+            "Fondo": "Gainvest Global VIII - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 1486943655.57,
+            "Hon_SG": 3.0,
+            "Hon_SD": 0.121
+        },
+        {
+            "Fondo": "Gainvest Global VIII - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 5921453257.31,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.121
+        },
+        {
+            "Fondo": "Gainvest Global VIII - Clase C",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 2.0,
+            "Hon_SD": 0.121
+        },
+        {
             "Fondo": "Galileo Multimercado IV - Clase A",
             "Moneda": "ARS",
             "Sociedad_Gerente": "Delta Asset Management S.A.",
@@ -26226,6 +27342,15 @@
             "Sociedad_Gerente": "Patagonia Inversora S.A.U. S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Patagonia S.A.",
             "Patrimonio": 4256624128.2,
+            "Hon_SG": 2.24,
+            "Hon_SD": 0.56
+        },
+        {
+            "Fondo": "Lombard Dinámico I - Clase U",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Patagonia Inversora S.A.U. S.G.F.C.I.",
+            "Sociedad_Depositaria": "Banco Patagonia S.A.",
+            "Patrimonio": 2712923077.26,
             "Hon_SG": 2.24,
             "Hon_SD": 0.56
         },
@@ -26414,7 +27539,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Parakeet S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 24266100909.01,
+            "Patrimonio": 24113867494.12,
             "Hon_SG": 2.5,
             "Hon_SD": 0.11
         },
@@ -26423,7 +27548,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Parakeet S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 30338516558.18,
+            "Patrimonio": 30147798443.47,
             "Hon_SG": 2.0,
             "Hon_SD": 0.11
         },
@@ -27184,6 +28309,15 @@
             "Hon_SD": 0.0
         },
         {
+            "Fondo": "Max Estrategico I - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
             "Fondo": "Max Estrategico I - Clase B",
             "Moneda": "ARS",
             "Sociedad_Gerente": "Max Capital Asset Management S.A.",
@@ -27278,7 +28412,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 28689765490.85,
+            "Patrimonio": 28689765493.29,
             "Hon_SG": 0.7319,
             "Hon_SD": 2.2681
         },
@@ -27290,6 +28424,15 @@
             "Patrimonio": 0.0,
             "Hon_SG": 1.1179,
             "Hon_SD": 1.2322
+        },
+        {
+            "Fondo": "Superfondo Combinado - Clase C",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
+            "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
+            "Patrimonio": 1434648060.32,
+            "Hon_SG": 0.596,
+            "Hon_SD": 0.6803
         },
         {
             "Fondo": "Superfondo Combinado - Clase C",
@@ -27476,7 +28619,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 72752434701.66,
+            "Patrimonio": 72752434702.87,
             "Hon_SG": 0.425,
             "Hon_SD": 0.525
         },
@@ -27584,7 +28727,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 18308949890.36,
+            "Patrimonio": 18308949921.75,
             "Hon_SG": 1.785,
             "Hon_SD": 0.315
         },
@@ -27611,7 +28754,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 6210462874.22,
+            "Patrimonio": 6210462875.62,
             "Hon_SG": 1.785,
             "Hon_SD": 0.315
         },
@@ -27692,7 +28835,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 24760049494.1,
+            "Patrimonio": 24760059480.88,
             "Hon_SG": 0.7319,
             "Hon_SD": 2.2681
         },
@@ -28262,6 +29405,60 @@
             "Patrimonio": 0.0,
             "Hon_SG": 2.0,
             "Hon_SD": 0.0908
+        },
+        {
+            "Fondo": "Gainvest Performance - Clase A",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Performance - Clase B",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 13950386.14,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Performance - Clase C",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
+            "Fondo": "Gainvest Performance II - Clase A",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
+            "Fondo": "Gainvest Performance II - Clase B",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 526.37,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
+            "Fondo": "Gainvest Performance II - Clase C",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
         },
         {
             "Fondo": "Mabra BAVSA Renta Dólar - Clase A",
@@ -28876,6 +30073,42 @@
             "Hon_SD": 0.0
         },
         {
+            "Fondo": "Consultatio Gestion II - Clase A",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "Consultatio Asset Management S.G.F.C.I.S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 2.2,
+            "Hon_SD": 0.115
+        },
+        {
+            "Fondo": "Consultatio Gestion II - Clase B",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "Consultatio Asset Management S.G.F.C.I.S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 6845849.23,
+            "Hon_SG": 1.1,
+            "Hon_SD": 0.115
+        },
+        {
+            "Fondo": "Consultatio Gestion II - Clase C",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "Consultatio Asset Management S.G.F.C.I.S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 1.1,
+            "Hon_SD": 0.115
+        },
+        {
+            "Fondo": "Consultatio Gestion II - Clase D",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "Consultatio Asset Management S.G.F.C.I.S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.6,
+            "Hon_SD": 0.115
+        },
+        {
             "Fondo": "IAM Renta Global - Clase A",
             "Moneda": "USD",
             "Sociedad_Gerente": "Industrial Asset Management S.G.F.C.I.S.A.",
@@ -29299,6 +30532,33 @@
             "Hon_SD": 0.0
         },
         {
+            "Fondo": "Gainvest Global IV - Clase A",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 1.0,
+            "Hon_SD": 0.121
+        },
+        {
+            "Fondo": "Gainvest Global IV - Clase B",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 18182147.16,
+            "Hon_SG": 1.9,
+            "Hon_SD": 0.121
+        },
+        {
+            "Fondo": "Max Estrategico III - Clase A",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
             "Fondo": "Max Estrategico III - Clase A",
             "Moneda": "USD",
             "Sociedad_Gerente": "Max Capital Asset Management S.A.",
@@ -29344,6 +30604,24 @@
             "Hon_SD": 0.0
         },
         {
+            "Fondo": "Max Estrategico III - Clase E Ley N° 27.743",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
+            "Fondo": "Max Estrategico IV - Clase A",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
             "Fondo": "Max Estrategico IV - Clase A",
             "Moneda": "USD",
             "Sociedad_Gerente": "Max Capital Asset Management S.A.",
@@ -29378,6 +30656,15 @@
             "Patrimonio": 14463902.45,
             "Hon_SG": 0.35,
             "Hon_SD": 0.1
+        },
+        {
+            "Fondo": "Max Estrategico IV - Clase E Ley N° 27.743",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
         },
         {
             "Fondo": "Max Estrategico IV - Clase E Ley N° 27.743",
@@ -30271,6 +31558,42 @@
             "Hon_SD": 0.1
         },
         {
+            "Fondo": "Gainvest PYMEs - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 2401364.48,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest PYMEs - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 21965556030.14,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest PYMEs - Clase C",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 7858320595.29,
+            "Hon_SG": 1.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Max Abierto PyMEs - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 22094518.32,
+            "Hon_SG": 2.25,
+            "Hon_SD": 0.13
+        },
+        {
             "Fondo": "Max Abierto PyMEs - Clase A",
             "Moneda": "ARS",
             "Sociedad_Gerente": "Max Capital Asset Management S.A.",
@@ -30482,7 +31805,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Consultatio Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 1146707.67,
+            "Patrimonio": 1147498.34,
             "Hon_SG": 2.0,
             "Hon_SD": 0.115
         },
@@ -30491,7 +31814,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Consultatio Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 90840653481.88,
+            "Patrimonio": 90903289061.61,
             "Hon_SG": 2.0,
             "Hon_SD": 0.115
         },
@@ -31063,6 +32386,15 @@
             "Hon_SD": 0.27
         },
         {
+            "Fondo": "Apolo Pymes - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "GMC Asset Management S.A.U.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.22,
+            "Hon_SD": 0.12
+        },
+        {
             "Fondo": "Argenfunds Abierto Pymes - Clase A",
             "Moneda": "ARS",
             "Sociedad_Gerente": "Argenfunds S.A.",
@@ -31274,7 +32606,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bull Market Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 6773467.71,
+            "Patrimonio": 6787915.79,
             "Hon_SG": 2.25,
             "Hon_SD": 0.15
         },
@@ -31283,7 +32615,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bull Market Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 15205371163.55,
+            "Patrimonio": 15237809350.23,
             "Hon_SG": 2.25,
             "Hon_SD": 0.15
         },
@@ -31454,7 +32786,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 443536163.63,
+            "Patrimonio": 442608022.8,
             "Hon_SG": 2.25,
             "Hon_SD": 0.15
         },
@@ -31463,7 +32795,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 759557793.72,
+            "Patrimonio": 759696755.19,
             "Hon_SG": 1.85,
             "Hon_SD": 0.15
         },
@@ -31472,7 +32804,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 681431270.55,
+            "Patrimonio": 681562471.25,
             "Hon_SG": 1.5,
             "Hon_SD": 0.15
         },
@@ -31567,6 +32899,15 @@
             "Hon_SD": 1.0
         },
         {
+            "Fondo": "Lombard Abierto Pymes",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Patagonia Inversora S.A.U. S.G.F.C.I.",
+            "Sociedad_Depositaria": "Banco Patagonia S.A.",
+            "Patrimonio": 763218489.14,
+            "Hon_SG": 1.6,
+            "Hon_SD": 0.4
+        },
+        {
             "Fondo": "Lombard Abierto Pymes - Clase A",
             "Moneda": "ARS",
             "Sociedad_Gerente": "Patagonia Inversora S.A.U. S.G.F.C.I.",
@@ -31657,12 +32998,30 @@
             "Hon_SD": 0.1
         },
         {
+            "Fondo": "MAX Gestion Abierto Pyme I - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 572078170.18,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.1
+        },
+        {
             "Fondo": "MAX Gestion Abierto Pyme I - Clase B",
             "Moneda": "ARS",
             "Sociedad_Gerente": "Max Capital Asset Management S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
             "Patrimonio": 812862185.36,
             "Hon_SG": 0.0,
+            "Hon_SD": 0.1
+        },
+        {
+            "Fondo": "MAX Gestion Abierto Pyme I - Clase E",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 20039192234.01,
+            "Hon_SG": 1.25,
             "Hon_SD": 0.1
         },
         {
@@ -31970,6 +33329,33 @@
             "Patrimonio": 2123049564.55,
             "Hon_SG": 1.75,
             "Hon_SD": 0.125
+        },
+        {
+            "Fondo": "Gainvest Infraestructura FCI Abierto - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 15116867.15,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Infraestructura FCI Abierto - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 72824675.16,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Infraestructura FCI Abierto - Clase C",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 1305433845.04,
+            "Hon_SG": 1.5,
+            "Hon_SD": 0.1452
         },
         {
             "Fondo": "SBS Desarrollo Infraestructura II - Clase B",
@@ -32674,6 +34060,42 @@
             "Hon_SD": 0.125
         },
         {
+            "Fondo": "Gainvest Infraestructura FCI Abierto - Clase D",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Infraestructura FCI Abierto - Clase E",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Infraestructura FCI Abierto - Clase F",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Infraestructura FCI Abierto - Clase G",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.1452
+        },
+        {
             "Fondo": "Stonex Infraestructura FCI Abierto - Clase D",
             "Moneda": "USD",
             "Sociedad_Gerente": "StoneX Asset Management S.A.",
@@ -33011,7 +34433,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Consultatio Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 8530894173.55,
+            "Patrimonio": 8532691167.0,
             "Hon_SG": 2.5,
             "Hon_SD": 0.115
         },
@@ -33020,7 +34442,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Consultatio Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 224668980491.4,
+            "Patrimonio": 224716252412.0,
             "Hon_SG": 1.5,
             "Hon_SD": 0.115
         },
@@ -33452,7 +34874,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bull Market Asset Management S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 999.62,
+            "Patrimonio": 10506999.56,
             "Hon_SG": 2.3,
             "Hon_SD": 0.15
         },
@@ -33578,9 +35000,18 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 45856606496.86,
+            "Patrimonio": 46058379980.58,
             "Hon_SG": 0.7,
             "Hon_SD": 0.1
+        },
+        {
+            "Fondo": "Max Retorno Total Pesos - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
         },
         {
             "Fondo": "Max Retorno Total Pesos - Clase A",
@@ -33628,6 +35059,15 @@
             "Hon_SD": 0.0
         },
         {
+            "Fondo": "Max Retorno Total Pesos II - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
             "Fondo": "Max Retorno Total Pesos II - Clase B",
             "Moneda": "ARS",
             "Sociedad_Gerente": "Max Capital Asset Management S.A.",
@@ -33664,6 +35104,15 @@
             "Hon_SD": 0.0
         },
         {
+            "Fondo": "Max Retorno Total Pesos III - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
+        },
+        {
             "Fondo": "Max Retorno Total Pesos III - Clase B",
             "Moneda": "ARS",
             "Sociedad_Gerente": "Max Capital Asset Management S.A.",
@@ -33689,6 +35138,15 @@
             "Patrimonio": 25026049915.68,
             "Hon_SG": 0.73,
             "Hon_SD": 0.1
+        },
+        {
+            "Fondo": "Max Retorno Total Pesos IV - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.0,
+            "Hon_SD": 0.0
         },
         {
             "Fondo": "Max Retorno Total Pesos IV - Clase A",
@@ -34082,7 +35540,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 2967466.73,
+            "Patrimonio": 2968437.86,
             "Hon_SG": 1.9,
             "Hon_SD": 0.1
         },
@@ -34091,7 +35549,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 2403887.35,
+            "Patrimonio": 2404672.93,
             "Hon_SG": 1.9,
             "Hon_SD": 0.1
         },
@@ -34181,7 +35639,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 733075.1,
+            "Patrimonio": 734132.12,
             "Hon_SG": 1.1,
             "Hon_SD": 0.1
         },
@@ -34190,7 +35648,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 207552.28,
+            "Patrimonio": 207851.54,
             "Hon_SG": 1.1,
             "Hon_SD": 0.1
         },
@@ -34199,7 +35657,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 10366618.29,
+            "Patrimonio": 10380931.82,
             "Hon_SG": 1.1,
             "Hon_SD": 0.1
         },
@@ -34667,7 +36125,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 4868535045.22,
+            "Patrimonio": 4868535048.73,
             "Hon_SG": 2.0825,
             "Hon_SD": 0.3675
         },
@@ -34769,6 +36227,15 @@
             "Patrimonio": 1623278289483.07,
             "Hon_SG": 0.05,
             "Hon_SD": 1.75
+        },
+        {
+            "Fondo": "1822 Raices Ahorro Pesos",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Provinfondos S.A.S.G.F.C.I.",
+            "Sociedad_Depositaria": "Banco Provincia de Buenos Aires",
+            "Patrimonio": 286293624763.55,
+            "Hon_SG": 1.0,
+            "Hon_SD": 1.5
         },
         {
             "Fondo": "1822 Raices Ahorro Pesos - Clase A",
@@ -35036,7 +36503,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 2030012425945.73,
+            "Patrimonio": 2084668806889.28,
             "Hon_SG": 1.7119,
             "Hon_SD": 0.1701
         },
@@ -35045,7 +36512,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 230757098815.33,
+            "Patrimonio": 233963790147.35,
             "Hon_SG": 2.8473,
             "Hon_SD": 0.2847
         },
@@ -35099,7 +36566,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 224322479525.73,
+            "Patrimonio": 225451426382.11,
             "Hon_SG": 2.35,
             "Hon_SD": 0.1
         },
@@ -35117,7 +36584,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 131396155438.87,
+            "Patrimonio": 140301561293.19,
             "Hon_SG": 1.55,
             "Hon_SD": 0.1
         },
@@ -35126,7 +36593,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 380470596678.89,
+            "Patrimonio": 365470596678.89,
             "Hon_SG": 1.45,
             "Hon_SD": 0.1
         },
@@ -35153,7 +36620,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 63999585.17,
+            "Patrimonio": 65336725.0,
             "Hon_SG": 2.5,
             "Hon_SD": 0.1
         },
@@ -35270,7 +36737,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 86607133801.66,
+            "Patrimonio": 86567133801.66,
             "Hon_SG": 1.79,
             "Hon_SD": 0.33
         },
@@ -35585,7 +37052,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Delta Asset Management S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 736507487605.82,
+            "Patrimonio": 736258460432.71,
             "Hon_SG": 2.0,
             "Hon_SD": 0.0847
         },
@@ -35639,7 +37106,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "BBVA Asset Management Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "BBVA Argentina S.A.",
-            "Patrimonio": 536335929995.81,
+            "Patrimonio": 541692009761.94,
             "Hon_SG": 1.879,
             "Hon_SD": 0.121
         },
@@ -35648,7 +37115,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "BBVA Asset Management Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "BBVA Argentina S.A.",
-            "Patrimonio": 3809848523682.48,
+            "Patrimonio": 3809848523684.65,
             "Hon_SG": 1.979,
             "Hon_SD": 0.121
         },
@@ -35684,7 +37151,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 3850928884243.08,
+            "Patrimonio": 3813271604981.7,
             "Hon_SG": 2.975,
             "Hon_SD": 0.525
         },
@@ -35693,7 +37160,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 4848759792735.16,
+            "Patrimonio": 4804980506166.49,
             "Hon_SG": 1.7425,
             "Hon_SD": 0.3075
         },
@@ -35702,7 +37169,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 1142326469194.15,
+            "Patrimonio": 1114059350821.88,
             "Hon_SG": 1.445,
             "Hon_SD": 0.255
         },
@@ -35711,7 +37178,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 351944087111.42,
+            "Patrimonio": 354687715736.27,
             "Hon_SG": 0.4715,
             "Hon_SD": 1.5785
         },
@@ -35729,7 +37196,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 6082328395.19,
+            "Patrimonio": 6257451775.61,
             "Hon_SG": 2.4,
             "Hon_SD": 0.1
         },
@@ -35738,7 +37205,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 133896309268.1,
+            "Patrimonio": 133904577947.83,
             "Hon_SG": 2.15,
             "Hon_SD": 0.1
         },
@@ -35747,7 +37214,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 70724789594.11,
+            "Patrimonio": 59953026477.83,
             "Hon_SG": 1.4,
             "Hon_SD": 0.1
         },
@@ -35819,9 +37286,18 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Industrial Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Industrial S.A.",
-            "Patrimonio": 1047723750.5,
+            "Patrimonio": 1142104759.95,
             "Hon_SG": 3.6,
             "Hon_SD": 0.05
+        },
+        {
+            "Fondo": "Lombard Renta en Pesos",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Patagonia Inversora S.A.U. S.G.F.C.I.",
+            "Sociedad_Depositaria": "Banco Patagonia S.A.",
+            "Patrimonio": 172903829053.37,
+            "Hon_SG": 1.36,
+            "Hon_SD": 0.34
         },
         {
             "Fondo": "Lombard Renta en Pesos - Clase A",
@@ -35864,7 +37340,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Mariva Asset Management S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Mariva S.A.",
-            "Patrimonio": 2164421936.6,
+            "Patrimonio": 2165499169.57,
             "Hon_SG": 3.0,
             "Hon_SD": 0.12
         },
@@ -35873,7 +37349,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Mariva Asset Management S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Mariva S.A.",
-            "Patrimonio": 147438971755.2,
+            "Patrimonio": 151209648910.79,
             "Hon_SG": 1.4498,
             "Hon_SD": 0.12
         },
@@ -35896,12 +37372,30 @@
             "Hon_SD": 0.13
         },
         {
+            "Fondo": "Max Money Market - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 4589435395.04,
+            "Hon_SG": 2.0,
+            "Hon_SD": 0.13
+        },
+        {
             "Fondo": "Max Money Market - Clase B",
             "Moneda": "ARS",
             "Sociedad_Gerente": "Max Capital Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 481489320362.04,
+            "Patrimonio": 486356156853.02,
             "Hon_SG": 1.4,
+            "Hon_SD": 0.13
+        },
+        {
+            "Fondo": "Max Money Market - Clase E Ley N° 27.743",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 8779.39,
+            "Hon_SG": 2.0,
             "Hon_SD": 0.13
         },
         {
@@ -35927,7 +37421,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "MEGA QM S.A.",
             "Sociedad_Depositaria": "Banco de Servicios y Transacciones S.A. (BST)",
-            "Patrimonio": 538583269245.15,
+            "Patrimonio": 538160269245.15,
             "Hon_SG": 1.39,
             "Hon_SD": 0.121
         },
@@ -35936,7 +37430,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "MEGA QM S.A.",
             "Sociedad_Depositaria": "Banco de Servicios y Transacciones S.A. (BST)",
-            "Patrimonio": 4580989359.28,
+            "Patrimonio": 5055989359.28,
             "Hon_SG": 2.9,
             "Hon_SD": 0.121
         },
@@ -36161,7 +37655,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Pellegrini S.A.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco de La Nacion Argentina",
-            "Patrimonio": 202289493410.86,
+            "Patrimonio": 205936558971.4,
             "Hon_SG": 0.96,
             "Hon_SD": 0.54
         },
@@ -36176,6 +37670,51 @@
         },
         {
             "Fondo": "Pellegrini Liquidez Pesos - Clase E",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Pellegrini S.A.S.G.F.C.I.",
+            "Sociedad_Depositaria": "Banco de La Nacion Argentina",
+            "Patrimonio": 0.0,
+            "Hon_SG": 1.2,
+            "Hon_SD": 0.3
+        },
+        {
+            "Fondo": "Pellegrini Liquidez Pesos Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Pellegrini S.A.S.G.F.C.I.",
+            "Sociedad_Depositaria": "Banco de La Nacion Argentina",
+            "Patrimonio": 96.95,
+            "Hon_SG": 1.2,
+            "Hon_SD": 0.3
+        },
+        {
+            "Fondo": "Pellegrini Liquidez Pesos Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Pellegrini S.A.S.G.F.C.I.",
+            "Sociedad_Depositaria": "Banco de La Nacion Argentina",
+            "Patrimonio": 0.0,
+            "Hon_SG": 1.2,
+            "Hon_SD": 0.3
+        },
+        {
+            "Fondo": "Pellegrini Liquidez Pesos Clase C",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Pellegrini S.A.S.G.F.C.I.",
+            "Sociedad_Depositaria": "Banco de La Nacion Argentina",
+            "Patrimonio": 205936558971.4,
+            "Hon_SG": 0.96,
+            "Hon_SD": 0.54
+        },
+        {
+            "Fondo": "Pellegrini Liquidez Pesos Clase D",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Pellegrini S.A.S.G.F.C.I.",
+            "Sociedad_Depositaria": "Banco de La Nacion Argentina",
+            "Patrimonio": 0.0,
+            "Hon_SG": 1.2,
+            "Hon_SD": 0.3
+        },
+        {
+            "Fondo": "Pellegrini Liquidez Pesos Clase E",
             "Moneda": "ARS",
             "Sociedad_Gerente": "Pellegrini S.A.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco de La Nacion Argentina",
@@ -36220,6 +37759,24 @@
             "Hon_SD": 0.32
         },
         {
+            "Fondo": "Pionero Pesos - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
+            "Sociedad_Depositaria": "Banco Macro S.A.",
+            "Patrimonio": 130053451864.92,
+            "Hon_SG": 2.88,
+            "Hon_SD": 0.32
+        },
+        {
+            "Fondo": "Pionero Pesos - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
+            "Sociedad_Depositaria": "Banco Macro S.A.",
+            "Patrimonio": 322992235338.04,
+            "Hon_SG": 1.71,
+            "Hon_SD": 0.19
+        },
+        {
             "Fondo": "Pionero Pesos - Clase B",
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
@@ -36242,7 +37799,16 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 503632610567.67,
+            "Patrimonio": 509474528517.38,
+            "Hon_SG": 2.88,
+            "Hon_SD": 0.32
+        },
+        {
+            "Fondo": "Pionero Pesos Plus - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
+            "Sociedad_Depositaria": "Banco Macro S.A.",
+            "Patrimonio": 509474528517.38,
             "Hon_SG": 2.88,
             "Hon_SD": 0.32
         },
@@ -36251,7 +37817,16 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 2607525634020.29,
+            "Patrimonio": 2553161007672.62,
+            "Hon_SG": 1.71,
+            "Hon_SD": 0.19
+        },
+        {
+            "Fondo": "Pionero Pesos Plus - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
+            "Sociedad_Depositaria": "Banco Macro S.A.",
+            "Patrimonio": 2553161007672.62,
             "Hon_SG": 1.71,
             "Hon_SD": 0.19
         },
@@ -36260,7 +37835,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 2049285567.37,
+            "Patrimonio": 2050358339.75,
             "Hon_SG": 2.25,
             "Hon_SD": 0.25
         },
@@ -36269,7 +37844,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Supervielle Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Supervielle S.A.",
-            "Patrimonio": 418516512465.93,
+            "Patrimonio": 419823104326.28,
             "Hon_SG": 2.45,
             "Hon_SD": 0.05
         },
@@ -36278,7 +37853,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Supervielle Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Supervielle S.A.",
-            "Patrimonio": 33002809781.83,
+            "Patrimonio": 32580730988.87,
             "Hon_SG": 3.92,
             "Hon_SD": 0.08
         },
@@ -36287,7 +37862,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Supervielle Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Supervielle S.A.",
-            "Patrimonio": 639862663050.79,
+            "Patrimonio": 564453476769.03,
             "Hon_SG": 1.715,
             "Hon_SD": 0.035
         },
@@ -36422,7 +37997,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 2394289239406.38,
+            "Patrimonio": 2394661969026.14,
             "Hon_SG": 0.7944,
             "Hon_SD": 2.4556
         },
@@ -36431,7 +38006,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 2299941486244.79,
+            "Patrimonio": 2299941486244.89,
             "Hon_SG": 0.9179,
             "Hon_SD": 1.0322
         },
@@ -36449,7 +38024,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 943520642931.62,
+            "Patrimonio": 943520642931.6,
             "Hon_SG": 0.9074,
             "Hon_SD": 1.0427
         },
@@ -36467,7 +38042,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 55772330296.02,
+            "Patrimonio": 55773918835.71,
             "Hon_SG": 0.1365,
             "Hon_SD": 0.8635
         },
@@ -36476,7 +38051,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 1454266753211.05,
+            "Patrimonio": 1454266753224.0,
             "Hon_SG": 0.7319,
             "Hon_SD": 2.2681
         },
@@ -36485,7 +38060,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 157532964884.51,
+            "Patrimonio": 157532964884.54,
             "Hon_SG": 0.9679,
             "Hon_SD": 1.0822
         },
@@ -37007,7 +38582,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 120272789807.23,
+            "Patrimonio": 118244243866.39,
             "Hon_SG": 2.22,
             "Hon_SD": 0.287
         },
@@ -37016,7 +38591,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 40123152572.84,
+            "Patrimonio": 40090571801.67,
             "Hon_SG": 2.8098,
             "Hon_SD": 0.3152
         },
@@ -37037,6 +38612,42 @@
             "Patrimonio": 178875968803.73,
             "Hon_SG": 2.02,
             "Hon_SD": 0.15
+        },
+        {
+            "Fondo": "Gainvest Pesos - Clase A",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 2287100191.11,
+            "Hon_SG": 2.0,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Pesos - Clase B",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 71719598679.29,
+            "Hon_SG": 2.0,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Pesos - Clase C",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 12905344808.6,
+            "Hon_SG": 1.2,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Pesos - Clase Ley N° 27.743",
+            "Moneda": "ARS",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 2.0,
+            "Hon_SD": 0.0
         },
         {
             "Fondo": "Stonex Pesos - Clase A",
@@ -37178,7 +38789,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 46129437.12,
+            "Patrimonio": 46599123.83,
             "Hon_SG": 0.1352,
             "Hon_SD": 0.0134
         },
@@ -37187,7 +38798,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 59702207.18,
+            "Patrimonio": 59542542.91,
             "Hon_SG": 0.4519,
             "Hon_SD": 0.0452
         },
@@ -37196,7 +38807,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 32027455.75,
+            "Patrimonio": 32496045.5,
             "Hon_SG": 0.2914,
             "Hon_SD": 0.0324
         },
@@ -37205,7 +38816,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 12084461.72,
+            "Patrimonio": 12085086.1,
             "Hon_SG": 0.2079,
             "Hon_SD": 0.0208
         },
@@ -37250,7 +38861,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 130208.51,
+            "Patrimonio": 130208.55,
             "Hon_SG": 0.3164,
             "Hon_SD": 0.0316
         },
@@ -37277,7 +38888,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 183581308.82,
+            "Patrimonio": 186105538.77,
             "Hon_SG": 0.3,
             "Hon_SD": 0.08
         },
@@ -37286,7 +38897,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 76099012.52,
+            "Patrimonio": 66901098.99,
             "Hon_SG": 0.25,
             "Hon_SD": 0.08
         },
@@ -37295,7 +38906,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 129721446.01,
+            "Patrimonio": 132521446.01,
             "Hon_SG": 0.25,
             "Hon_SD": 0.08
         },
@@ -37313,7 +38924,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 5628751.52,
+            "Patrimonio": 5240651.52,
             "Hon_SG": 0.25,
             "Hon_SD": 0.08
         },
@@ -37561,6 +39172,33 @@
             "Hon_SD": 0.0263
         },
         {
+            "Fondo": "Gainvest Dólares Premium - Clase A",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 3534671.52,
+            "Hon_SG": 0.3,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Dólares Premium - Clase B",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 5520327.33,
+            "Hon_SG": 0.2,
+            "Hon_SD": 0.1452
+        },
+        {
+            "Fondo": "Gainvest Dólares Premium - Clase C",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "StoneX Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 0.15,
+            "Hon_SD": 0.1452
+        },
+        {
             "Fondo": "Galileo Pesos - Clase C",
             "Moneda": "USD",
             "Sociedad_Gerente": "Delta Asset Management S.A.",
@@ -37718,7 +39356,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Industrial Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Industrial S.A.",
-            "Patrimonio": 1087955055.14,
+            "Patrimonio": 1087950830.34,
             "Hon_SG": 0.15,
             "Hon_SD": 0.05
         },
@@ -37777,6 +39415,15 @@
             "Hon_SD": 0.09
         },
         {
+            "Fondo": "Max Money Market Dólares - Clase A",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 9816869.41,
+            "Hon_SG": 0.3,
+            "Hon_SD": 0.09
+        },
+        {
             "Fondo": "Max Money Market Dólares - Clase B",
             "Moneda": "USD",
             "Sociedad_Gerente": "Max Capital Asset Management S.A.",
@@ -37813,6 +39460,15 @@
             "Hon_SD": 0.09
         },
         {
+            "Fondo": "Max Money Market Dólares - Clase E Ley N° 27.743",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "Max Capital Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco Comafi S.A.",
+            "Patrimonio": 407.19,
+            "Hon_SG": 0.3,
+            "Hon_SD": 0.09
+        },
+        {
             "Fondo": "MEGAQM Liquidez Dólar - Clase A",
             "Moneda": "USD",
             "Sociedad_Gerente": "MEGA QM S.A.",
@@ -37826,7 +39482,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "MEGA QM S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 373870551.91,
+            "Patrimonio": 371370551.91,
             "Hon_SG": 0.1,
             "Hon_SD": 0.1
         },
@@ -38002,6 +39658,24 @@
             "Hon_SD": 0.05
         },
         {
+            "Fondo": "Pionero Money Market Dólar - Clase A",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
+            "Sociedad_Depositaria": "Banco Macro S.A.",
+            "Patrimonio": 272034405.36,
+            "Hon_SG": 0.45,
+            "Hon_SD": 0.05
+        },
+        {
+            "Fondo": "Pionero Money Market Dólar - Clase B",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
+            "Sociedad_Depositaria": "Banco Macro S.A.",
+            "Patrimonio": 437500391.64,
+            "Hon_SG": 0.36,
+            "Hon_SD": 0.04
+        },
+        {
             "Fondo": "Pionero Money Market Dólar - Clase B",
             "Moneda": "USD",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
@@ -38168,7 +39842,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 49950690.55,
+            "Patrimonio": 49950690.56,
             "Hon_SG": 0.1499,
             "Hon_SD": 0.1951
         },

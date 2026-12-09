@@ -1,5 +1,5 @@
 {
-    "fecha_actualizacion": "08/12/2026 13:23:23",
+    "fecha_actualizacion": "09/12/2026 15:42:39",
     "fuente": "https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion",
     "cerrados": [
         {
@@ -189,20 +189,20 @@
         },
         {
             "fecha": "27 nov. 2026",
-            "denominacion": "Bull Market Táctico Fci",
-            "objeto": "Renta Mixta",
-            "sociedad_gerente": "BULL MARKET ASSET MANAGEMENT S.A.",
-            "sociedad_depositaria": "Banco de Valores S.A.",
-            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/77E80594-9A24-4E53-8645-12B3385981A3",
-            "fecha_iso": "2026-11-27"
-        },
-        {
-            "fecha": "27 nov. 2026",
             "denominacion": "Bull Market Ahorro Plus",
             "objeto": "Renta Fija",
             "sociedad_gerente": "BULL MARKET ASSET MANAGEMENT S.A.",
             "sociedad_depositaria": "Banco de Valores S.A.",
             "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/68AB276A-17A9-4F8C-80A7-C8907D41740E",
+            "fecha_iso": "2026-11-27"
+        },
+        {
+            "fecha": "27 nov. 2026",
+            "denominacion": "Bull Market Táctico Fci",
+            "objeto": "Renta Mixta",
+            "sociedad_gerente": "BULL MARKET ASSET MANAGEMENT S.A.",
+            "sociedad_depositaria": "Banco de Valores S.A.",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/77E80594-9A24-4E53-8645-12B3385981A3",
             "fecha_iso": "2026-11-27"
         },
         {
