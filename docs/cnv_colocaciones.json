@@ -1,7 +1,31 @@
 {
-    "fecha_actualizacion": "09/12/2026 15:42:39",
+    "fecha_actualizacion": "10/12/2026 17:33:57",
     "fuente": "https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion",
     "cerrados": [
+        {
+            "fecha": "10 dic. 2026",
+            "denominacion": "Allaria Portland Llave Fondo Común De Inversión Cerrado Inmobiliario",
+            "objeto": "Inmobiliario",
+            "sociedad_gerente": "ALLARIA FONDOS ADMINISTRADOS SGFCI S.A.",
+            "sociedad_depositaria": "Banco de Valores S.A.",
+            "prospecto": "https://aif2.cnv.gov.ar/Presentations/publicview/6AE87E85-8169-4133-AE96-C00166254AC1",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/968EBCC8-C9CB-4EBF-A83D-24B417D96DFD",
+            "aviso_suscripcion": "https://aif2.cnv.gov.ar/Presentations/publicview/7FE82107-A7FD-40F2-8EBE-3FD051C3E200",
+            "resultado_colocacion": "https://aif2.cnv.gov.ar/Presentations/publicview/CB650325-F0CF-43F0-98A4-E9AE18C85943",
+            "fecha_iso": "2026-12-10"
+        },
+        {
+            "fecha": "10 dic. 2026",
+            "denominacion": "Fondo Común De Inversión Cerrado Inmobiliario Jade",
+            "objeto": "Inmobiliario",
+            "sociedad_gerente": "MERCOFOND SOCIEDAD GERENTE DE FONDOS COMUNES DE INVERSION S.A.",
+            "sociedad_depositaria": "Banco de Valores S.A.",
+            "prospecto": "https://aif2.cnv.gov.ar/Presentations/publicview/B878CED9-21E7-4CCF-B8C8-80B449AEA3CC",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/F4D8DEA5-F487-4B7B-9193-2BFA2A03CC58",
+            "aviso_suscripcion": "https://aif2.cnv.gov.ar/Presentations/publicview/E19A4B08-A02E-44C2-9F94-E2B84D625C43",
+            "resultado_colocacion": "https://aif2.cnv.gov.ar/Presentations/publicview/EFCCBEC0-959D-40EE-B835-F7302B0A5534",
+            "fecha_iso": "2026-12-10"
+        },
         {
             "fecha": "4 dic. 2026",
             "denominacion": "Fondo Común De Inversión Cerrado Inmobiliario Simón Hotel",
@@ -104,9 +128,9 @@
             "objeto": "",
             "sociedad_gerente": "VALIANT ASSET MANAGEMENT SOCIEDAD GERENTE DE FONDOS COMUNES DE INVERSIÓN S.A.U.",
             "sociedad_depositaria": "Banco de Valores S.A.",
-            "prospecto": "https://aif2.cnv.gov.ar/Presentations/publicview/ADB5B129-7433-4863-B139-FE63CFBF4F2C",
-            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/D95BA346-E959-4422-B4E8-C2C117C85B77",
-            "aviso_suscripcion": "https://aif2.cnv.gov.ar/Presentations/publicview/E34A3E8C-0D60-46A9-BC56-DCC313DB571C",
+            "prospecto": "https://aif2.cnv.gov.ar/Presentations/publicview/EC7376F0-E3BE-44AB-B786-283922D91C92",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/00EE333B-6AAE-4E08-88CC-425780C33B75",
+            "aviso_suscripcion": "https://aif2.cnv.gov.ar/Presentations/publicview/421A2F3F-7FC8-4C3E-BBCC-9DF63C84CA2C",
             "resultado_colocacion": "https://aif2.cnv.gov.ar/Presentations/publicview/B60FE94F-5080-4FD9-818B-29BC24DAF8EA",
             "fecha_iso": "2026-03-06"
         },
@@ -189,20 +213,20 @@
         },
         {
             "fecha": "27 nov. 2026",
-            "denominacion": "Bull Market Ahorro Plus",
-            "objeto": "Renta Fija",
-            "sociedad_gerente": "BULL MARKET ASSET MANAGEMENT S.A.",
-            "sociedad_depositaria": "Banco de Valores S.A.",
-            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/68AB276A-17A9-4F8C-80A7-C8907D41740E",
-            "fecha_iso": "2026-11-27"
-        },
-        {
-            "fecha": "27 nov. 2026",
             "denominacion": "Bull Market Táctico Fci",
             "objeto": "Renta Mixta",
             "sociedad_gerente": "BULL MARKET ASSET MANAGEMENT S.A.",
             "sociedad_depositaria": "Banco de Valores S.A.",
             "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/77E80594-9A24-4E53-8645-12B3385981A3",
+            "fecha_iso": "2026-11-27"
+        },
+        {
+            "fecha": "27 nov. 2026",
+            "denominacion": "Bull Market Ahorro Plus",
+            "objeto": "Renta Fija",
+            "sociedad_gerente": "BULL MARKET ASSET MANAGEMENT S.A.",
+            "sociedad_depositaria": "Banco de Valores S.A.",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/68AB276A-17A9-4F8C-80A7-C8907D41740E",
             "fecha_iso": "2026-11-27"
         },
         {
@@ -252,20 +276,20 @@
         },
         {
             "fecha": "4 nov. 2026",
-            "denominacion": "Quiron Plus",
-            "objeto": "Renta Fija",
-            "sociedad_gerente": "QUIRON ASSET MANAGEMENT S.A.",
-            "sociedad_depositaria": "Banco Comafi S.A.",
-            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/DD4B50E0-4B77-4615-AFBC-E86AA4A540A8",
-            "fecha_iso": "2026-11-04"
-        },
-        {
-            "fecha": "4 nov. 2026",
             "denominacion": "Bavsa Mg Alfa Renta Dólares Balanceado",
             "objeto": "Renta Mixta",
             "sociedad_gerente": "BAVSA FONDOS SA",
             "sociedad_depositaria": "Banco de Valores S.A.",
             "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/9AE64EB3-8B12-4215-BD5F-57303C59271B",
+            "fecha_iso": "2026-11-04"
+        },
+        {
+            "fecha": "4 nov. 2026",
+            "denominacion": "Quiron Plus",
+            "objeto": "Renta Fija",
+            "sociedad_gerente": "QUIRON ASSET MANAGEMENT S.A.",
+            "sociedad_depositaria": "Banco Comafi S.A.",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/DD4B50E0-4B77-4615-AFBC-E86AA4A540A8",
             "fecha_iso": "2026-11-04"
         },
         {
