@@ -1,7 +1,7 @@
 {
-    "fecha_actualizacion": "15/12/2026 21:55:11",
+    "fecha_actualizacion": "16/12/2026 12:47:46",
     "archivo_origen": "20261215_Planilla_Diaria_A.xlsx",
-    "resumen_ia": "<p>En el mercado en <b>ARS</b>, Banco Industrial consolida el <b>segundo lugar de la industria</b> con un AUM de $11,59 billones, superando a Banco Comafi ($11,16 billones) y acortando distancia frente al líder Banco de Valores ($14,07 billones). En moneda extranjera (<b>USD</b>), donde las tres entidades mantienen carteras en escala menor a 0,01 billones, y sin registrar participación en <b>USB</b> (donde Valores marca 0,113% y Comafi 0,096%), el posicionamiento de volumen se define primordialmente en el libro en pesos.</p>\n\n<p>En materia de precios, BIND sostiene una estrategia marcadamente agresiva: nuestros fees promedio (<b>0,057% en ARS</b> y <b>0,052% en USD</b>) se ubican casi un <b>50% por debajo</b> de Comafi (0,127% ARS / 0,107% USD) y Valores (0,110% ARS / 0,101% USD). Si bien este esquema de <i>low-cost custody</i> funciona como un potente ancla para captar volumen institucional y rentabilizar vía cross-selling de tesorería, evidencia también un <b>margen significativo para retarifación selectiva</b> que permitiría capturar mayor rentabilidad directa sin resignar liderazgo competitivo.</p>",
+    "resumen_ia": "<p>En el segmento <b>ARS</b>, Banco Industrial consolida la <b>segunda posición</b> con <b>$11.59 billones</b> en AUM, superando a Banco Comafi ($11.16 B) y recortando brecha frente al líder Banco de Valores ($14.07 B). En moneda extranjera, los volúmenes de custodia se mantienen en escalas marginales respecto al billón para los tres actores en <b>USD</b>, registrándose además actividad exclusiva de Comafi y Valores en el tramo <b>USB</b>, donde BIND no presenta registro activo.</p>\n\n<p>Nuestra política comercial es de <b>alta agresividad por precio</b>: el fee promedio de BIND en ARS (<b>0.057%</b>) y en USD (<b>0.052%</b>) se ubica prácticamente a <b>mitad de tarifa</b> respecto a Valores (0.110% ARS / 0.101% USD) y Comafi (0.127% ARS / 0.107% USD). Si bien este descuento tarifario ha sido el catalizador para capturar cuota de mercado en moneda local y desplazar a Comafi, la sustancial dispersión frente al estándar de la industria sugiere un margen propicio para una <b>reprecificación gradual</b> que maximice ingresos por custodia sin resignar competitividad.</p>",
     "fondos": [
         {
             "Fondo": "BAVSA Renta Balanceado IX - Clase A",
@@ -1916,7 +1916,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Valiant Asset Management S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 59397914.87,
+            "Patrimonio": 60149058.88,
             "Hon_SG": 3.5,
             "Hon_SD": 0.18
         },
@@ -1925,7 +1925,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Valiant Asset Management S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 866360049.49,
+            "Patrimonio": 875931652.62,
             "Hon_SG": 4.0,
             "Hon_SD": 0.18
         },
@@ -14363,7 +14363,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Valiant Asset Management S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 4499886226.8,
+            "Patrimonio": 4501559143.99,
             "Hon_SG": 2.5,
             "Hon_SD": 0.18
         },
@@ -14372,7 +14372,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Valiant Asset Management S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 405058382.56,
+            "Patrimonio": 405200618.97,
             "Hon_SG": 3.25,
             "Hon_SD": 0.18
         },
@@ -14417,7 +14417,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Valiant Asset Management S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 720066908.33,
+            "Patrimonio": 720703698.07,
             "Hon_SG": 2.5,
             "Hon_SD": 0.18
         },
@@ -14426,7 +14426,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Valiant Asset Management S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 63625669.87,
+            "Patrimonio": 63681902.54,
             "Hon_SG": 2.5,
             "Hon_SD": 0.18
         },
@@ -14435,7 +14435,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Valiant Asset Management S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 420438964.16,
+            "Patrimonio": 420009548.31,
             "Hon_SG": 2.5,
             "Hon_SD": 0.18
         },
@@ -14453,7 +14453,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Valiant Asset Management S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 157463966.51,
+            "Patrimonio": 157483796.54,
             "Hon_SG": 2.0,
             "Hon_SD": 0.18
         },
@@ -14471,7 +14471,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Valiant Asset Management S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 690312222.43,
+            "Patrimonio": 685075460.7,
             "Hon_SG": 1.5,
             "Hon_SD": 0.18
         },
@@ -14480,7 +14480,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Valiant Asset Management S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 169798666.96,
+            "Patrimonio": 163720591.53,
             "Hon_SG": 2.0,
             "Hon_SD": 0.18
         },
@@ -31886,7 +31886,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Valiant Asset Management S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 16959716766.27,
+            "Patrimonio": 16969810340.6,
             "Hon_SG": 2.0,
             "Hon_SD": 0.18
         },
@@ -31895,7 +31895,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Valiant Asset Management S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 21642716.66,
+            "Patrimonio": 21654405.04,
             "Hon_SG": 4.0,
             "Hon_SD": 0.18
         },
@@ -33470,7 +33470,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Valiant Asset Management S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 13209149.73,
+            "Patrimonio": 13114366.84,
             "Hon_SG": 4.0,
             "Hon_SD": 0.18
         },
@@ -33479,7 +33479,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Valiant Asset Management S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 34011536.94,
+            "Patrimonio": 33767022.23,
             "Hon_SG": 4.5,
             "Hon_SD": 0.18
         },
@@ -35738,7 +35738,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 3704298657332.45,
+            "Patrimonio": 3719948014359.42,
             "Hon_SG": 2.975,
             "Hon_SD": 0.525
         },
@@ -35747,7 +35747,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 4834352941714.15,
+            "Patrimonio": 4974393023160.99,
             "Hon_SG": 1.7425,
             "Hon_SD": 0.3075
         },
@@ -35756,7 +35756,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 1356374450416.1,
+            "Patrimonio": 1125626516920.94,
             "Hon_SG": 1.445,
             "Hon_SD": 0.255
         },
@@ -35765,7 +35765,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 346411387841.79,
+            "Patrimonio": 347001833850.43,
             "Hon_SG": 0.4715,
             "Hon_SD": 1.5785
         },
@@ -36197,7 +36197,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Pellegrini S.A.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco de La Nacion Argentina",
-            "Patrimonio": 97.53,
+            "Patrimonio": 97.59,
             "Hon_SG": 1.2,
             "Hon_SD": 0.3
         },
@@ -36215,7 +36215,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Pellegrini S.A.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco de La Nacion Argentina",
-            "Patrimonio": 211233982520.35,
+            "Patrimonio": 214663276907.14,
             "Hon_SG": 0.96,
             "Hon_SD": 0.54
         },
@@ -36296,7 +36296,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 559250916285.48,
+            "Patrimonio": 558113444878.53,
             "Hon_SG": 2.88,
             "Hon_SD": 0.32
         },
@@ -36305,7 +36305,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 2628546417637.09,
+            "Patrimonio": 2916575019892.47,
             "Hon_SG": 1.71,
             "Hon_SD": 0.19
         },
@@ -36314,7 +36314,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 1940472379.06,
+            "Patrimonio": 1941504943.04,
             "Hon_SG": 2.25,
             "Hon_SD": 0.25
         },
@@ -38789,7 +38789,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Cohen S.A.",
             "Sociedad_Depositaria": "Deutsche Bank S.A.",
-            "Patrimonio": 8582906.2,
+            "Patrimonio": 8582908.78,
             "Hon_SG": 0.0,
             "Hon_SD": 0.0
         },
@@ -38798,7 +38798,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Cohen S.A.",
             "Sociedad_Depositaria": "Deutsche Bank S.A.",
-            "Patrimonio": 480206.82,
+            "Patrimonio": 480206.97,
             "Hon_SG": 0.0,
             "Hon_SD": 0.0
         },
