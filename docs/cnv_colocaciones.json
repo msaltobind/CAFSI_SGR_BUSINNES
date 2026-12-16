@@ -1,5 +1,5 @@
 {
-    "fecha_actualizacion": "14/12/2026 18:59:15",
+    "fecha_actualizacion": "15/12/2026 21:55:17",
     "fuente": "https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion",
     "cerrados": [
         {
@@ -128,10 +128,10 @@
             "objeto": "",
             "sociedad_gerente": "VALIANT ASSET MANAGEMENT SOCIEDAD GERENTE DE FONDOS COMUNES DE INVERSIÓN S.A.U.",
             "sociedad_depositaria": "Banco de Valores S.A.",
-            "prospecto": "https://aif2.cnv.gov.ar/Presentations/publicview/EC7376F0-E3BE-44AB-B786-283922D91C92",
-            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/00EE333B-6AAE-4E08-88CC-425780C33B75",
+            "prospecto": "https://aif2.cnv.gov.ar/Presentations/publicview/6EA0CDBF-85C8-4633-8D0F-84370076DED3",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/6C3EBC82-D17D-4D53-A768-922858693B8A",
             "aviso_suscripcion": "https://aif2.cnv.gov.ar/Presentations/publicview/421A2F3F-7FC8-4C3E-BBCC-9DF63C84CA2C",
-            "resultado_colocacion": "https://aif2.cnv.gov.ar/Presentations/publicview/B60FE94F-5080-4FD9-818B-29BC24DAF8EA",
+            "resultado_colocacion": "https://aif2.cnv.gov.ar/Presentations/publicview/FED29D62-8911-4F02-9EF0-760156F6EB21",
             "fecha_iso": "2026-03-06"
         },
         {
@@ -185,6 +185,15 @@
     ],
     "abiertos": [
         {
+            "fecha": "11 dic. 2026",
+            "denominacion": "Bull Market Dinamico Fci",
+            "objeto": "Renta Fija",
+            "sociedad_gerente": "BULL MARKET ASSET MANAGEMENT S.A.",
+            "sociedad_depositaria": "Banco Comafi S.A.",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/8B67F5D8-BF79-49D9-BF82-AA2EEDAAE5DE",
+            "fecha_iso": "2026-12-11"
+        },
+        {
             "fecha": "10 dic. 2026",
             "denominacion": "Axis Rosental Pesos Premium",
             "objeto": "Renta Mixta",
@@ -222,20 +231,20 @@
         },
         {
             "fecha": "27 nov. 2026",
-            "denominacion": "Bull Market Ahorro Plus",
-            "objeto": "Renta Fija",
-            "sociedad_gerente": "BULL MARKET ASSET MANAGEMENT S.A.",
-            "sociedad_depositaria": "Banco de Valores S.A.",
-            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/68AB276A-17A9-4F8C-80A7-C8907D41740E",
-            "fecha_iso": "2026-11-27"
-        },
-        {
-            "fecha": "27 nov. 2026",
             "denominacion": "Bull Market Táctico Fci",
             "objeto": "Renta Mixta",
             "sociedad_gerente": "BULL MARKET ASSET MANAGEMENT S.A.",
             "sociedad_depositaria": "Banco de Valores S.A.",
             "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/77E80594-9A24-4E53-8645-12B3385981A3",
+            "fecha_iso": "2026-11-27"
+        },
+        {
+            "fecha": "27 nov. 2026",
+            "denominacion": "Bull Market Ahorro Plus",
+            "objeto": "Renta Fija",
+            "sociedad_gerente": "BULL MARKET ASSET MANAGEMENT S.A.",
+            "sociedad_depositaria": "Banco de Valores S.A.",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/68AB276A-17A9-4F8C-80A7-C8907D41740E",
             "fecha_iso": "2026-11-27"
         },
         {
