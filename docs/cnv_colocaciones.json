@@ -1,7 +1,19 @@
 {
-    "fecha_actualizacion": "18/12/2026 07:58:33",
+    "fecha_actualizacion": "21/12/2026 09:34:17",
     "fuente": "https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion",
     "cerrados": [
+        {
+            "fecha": "18 dic. 2026",
+            "denominacion": "Valiant Fondo Común De Inversión Cerrado De Créditos",
+            "objeto": "",
+            "sociedad_gerente": "VALIANT ASSET MANAGEMENT SOCIEDAD GERENTE DE FONDOS COMUNES DE INVERSIÓN S.A.U.",
+            "sociedad_depositaria": "Banco de Valores S.A.",
+            "prospecto": "https://aif2.cnv.gov.ar/Presentations/publicview/6EA0CDBF-85C8-4633-8D0F-84370076DED3",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/6C3EBC82-D17D-4D53-A768-922858693B8A",
+            "aviso_suscripcion": "https://aif2.cnv.gov.ar/Presentations/publicview/421A2F3F-7FC8-4C3E-BBCC-9DF63C84CA2C",
+            "resultado_colocacion": "https://aif2.cnv.gov.ar/Presentations/publicview/B5D7AD6F-46C0-4058-910F-A319C3922514",
+            "fecha_iso": "2026-12-18"
+        },
         {
             "fecha": "10 dic. 2026",
             "denominacion": "Allaria Portland Llave Fondo Común De Inversión Cerrado Inmobiliario",
@@ -231,15 +243,6 @@
         },
         {
             "fecha": "1 dic. 2026",
-            "denominacion": "Único Liquidez Dólares",
-            "objeto": "Mercado de Dinero",
-            "sociedad_gerente": "COMAFI ADMINISTRADORA DE INVERSIONES S.G.F.C.I. S.A.U.",
-            "sociedad_depositaria": "Banco Comafi S.A.",
-            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/5CF646EA-9262-42FE-BF57-F40AD3F7BF68",
-            "fecha_iso": "2026-12-01"
-        },
-        {
-            "fecha": "1 dic. 2026",
             "denominacion": "Argenfunds Fondo Común De Inversión Abierto Pymes V",
             "objeto": "PyMes",
             "sociedad_gerente": "Argenfunds S.A.",
@@ -248,13 +251,13 @@
             "fecha_iso": "2026-12-01"
         },
         {
-            "fecha": "27 nov. 2026",
-            "denominacion": "Bull Market Ahorro Plus",
-            "objeto": "Renta Fija",
-            "sociedad_gerente": "BULL MARKET ASSET MANAGEMENT S.A.",
-            "sociedad_depositaria": "Banco de Valores S.A.",
-            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/68AB276A-17A9-4F8C-80A7-C8907D41740E",
-            "fecha_iso": "2026-11-27"
+            "fecha": "1 dic. 2026",
+            "denominacion": "Único Liquidez Dólares",
+            "objeto": "Mercado de Dinero",
+            "sociedad_gerente": "COMAFI ADMINISTRADORA DE INVERSIONES S.G.F.C.I. S.A.U.",
+            "sociedad_depositaria": "Banco Comafi S.A.",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/5CF646EA-9262-42FE-BF57-F40AD3F7BF68",
+            "fecha_iso": "2026-12-01"
         },
         {
             "fecha": "27 nov. 2026",
@@ -263,6 +266,15 @@
             "sociedad_gerente": "BULL MARKET ASSET MANAGEMENT S.A.",
             "sociedad_depositaria": "Banco de Valores S.A.",
             "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/77E80594-9A24-4E53-8645-12B3385981A3",
+            "fecha_iso": "2026-11-27"
+        },
+        {
+            "fecha": "27 nov. 2026",
+            "denominacion": "Bull Market Ahorro Plus",
+            "objeto": "Renta Fija",
+            "sociedad_gerente": "BULL MARKET ASSET MANAGEMENT S.A.",
+            "sociedad_depositaria": "Banco de Valores S.A.",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/68AB276A-17A9-4F8C-80A7-C8907D41740E",
             "fecha_iso": "2026-11-27"
         },
         {
