@@ -1,12 +1,12 @@
 {
-    "fecha_actualizacion": "21/12/2026 09:34:17",
+    "fecha_actualizacion": "22/12/2026 09:23:58",
     "fuente": "https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion",
     "cerrados": [
         {
             "fecha": "18 dic. 2026",
             "denominacion": "Valiant Fondo Común De Inversión Cerrado De Créditos",
             "objeto": "",
-            "sociedad_gerente": "VALIANT ASSET MANAGEMENT SOCIEDAD GERENTE DE FONDOS COMUNES DE INVERSIÓN S.A.U.",
+            "sociedad_gerente": "VALIANT SOCIEDAD GERENTE DE FCI S.A.U",
             "sociedad_depositaria": "Banco de Valores S.A.",
             "prospecto": "https://aif2.cnv.gov.ar/Presentations/publicview/6EA0CDBF-85C8-4633-8D0F-84370076DED3",
             "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/6C3EBC82-D17D-4D53-A768-922858693B8A",
@@ -78,7 +78,7 @@
             "fecha": "9 oct. 2026",
             "denominacion": "Valiant Ii Fondo Común De Inversión Cerrado De Créditos",
             "objeto": "",
-            "sociedad_gerente": "VALIANT ASSET MANAGEMENT SOCIEDAD GERENTE DE FONDOS COMUNES DE INVERSIÓN S.A.U.",
+            "sociedad_gerente": "VALIANT SOCIEDAD GERENTE DE FCI S.A.U",
             "sociedad_depositaria": "Banco de Valores S.A.",
             "prospecto": "https://aif2.cnv.gov.ar/Presentations/publicview/840AF07C-89AB-4288-B2A5-CF4467C917CA",
             "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/E7D5A562-FBF0-4748-BC33-DD33C2BD7927",
@@ -197,6 +197,15 @@
     ],
     "abiertos": [
         {
+            "fecha": "21 dic. 2026",
+            "denominacion": "Allaria Calificado Iv Fci",
+            "objeto": "Renta Mixta",
+            "sociedad_gerente": "ALLARIA FONDOS ADMINISTRADOS SGFCI S.A.",
+            "sociedad_depositaria": "Banco de Valores S.A.",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/B5B50234-D2F4-4324-AA8D-0E4855D53446",
+            "fecha_iso": "2026-12-21"
+        },
+        {
             "fecha": "11 dic. 2026",
             "denominacion": "Bull Market Dinamico Fci",
             "objeto": "Renta Fija",
@@ -243,15 +252,6 @@
         },
         {
             "fecha": "1 dic. 2026",
-            "denominacion": "Argenfunds Fondo Común De Inversión Abierto Pymes V",
-            "objeto": "PyMes",
-            "sociedad_gerente": "Argenfunds S.A.",
-            "sociedad_depositaria": "Banco Macro Bansud S.A.",
-            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/2B80E207-7139-47FC-83F0-E8E55DFE2610",
-            "fecha_iso": "2026-12-01"
-        },
-        {
-            "fecha": "1 dic. 2026",
             "denominacion": "Único Liquidez Dólares",
             "objeto": "Mercado de Dinero",
             "sociedad_gerente": "COMAFI ADMINISTRADORA DE INVERSIONES S.G.F.C.I. S.A.U.",
@@ -260,13 +260,13 @@
             "fecha_iso": "2026-12-01"
         },
         {
-            "fecha": "27 nov. 2026",
-            "denominacion": "Bull Market Táctico Fci",
-            "objeto": "Renta Mixta",
-            "sociedad_gerente": "BULL MARKET ASSET MANAGEMENT S.A.",
-            "sociedad_depositaria": "Banco de Valores S.A.",
-            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/77E80594-9A24-4E53-8645-12B3385981A3",
-            "fecha_iso": "2026-11-27"
+            "fecha": "1 dic. 2026",
+            "denominacion": "Argenfunds Fondo Común De Inversión Abierto Pymes V",
+            "objeto": "PyMes",
+            "sociedad_gerente": "Argenfunds S.A.",
+            "sociedad_depositaria": "Banco Macro Bansud S.A.",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/2B80E207-7139-47FC-83F0-E8E55DFE2610",
+            "fecha_iso": "2026-12-01"
         },
         {
             "fecha": "27 nov. 2026",
@@ -275,6 +275,15 @@
             "sociedad_gerente": "BULL MARKET ASSET MANAGEMENT S.A.",
             "sociedad_depositaria": "Banco de Valores S.A.",
             "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/68AB276A-17A9-4F8C-80A7-C8907D41740E",
+            "fecha_iso": "2026-11-27"
+        },
+        {
+            "fecha": "27 nov. 2026",
+            "denominacion": "Bull Market Táctico Fci",
+            "objeto": "Renta Mixta",
+            "sociedad_gerente": "BULL MARKET ASSET MANAGEMENT S.A.",
+            "sociedad_depositaria": "Banco de Valores S.A.",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/77E80594-9A24-4E53-8645-12B3385981A3",
             "fecha_iso": "2026-11-27"
         },
         {
