@@ -1,5 +1,5 @@
 {
-    "fecha_actualizacion": "24/12/2026 09:11:09",
+    "fecha_actualizacion": "25/12/2026 08:57:24",
     "fuente": "https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion",
     "cerrados": [
         {
@@ -207,20 +207,20 @@
         },
         {
             "fecha": "21 dic. 2026",
-            "denominacion": "Allaria Calificado Iv Fci",
-            "objeto": "Renta Mixta",
-            "sociedad_gerente": "ALLARIA FONDOS ADMINISTRADOS SGFCI S.A.",
-            "sociedad_depositaria": "Banco de Valores S.A.",
-            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/B5B50234-D2F4-4324-AA8D-0E4855D53446",
-            "fecha_iso": "2026-12-21"
-        },
-        {
-            "fecha": "21 dic. 2026",
             "denominacion": "Ciclo Nova Balanceado Ii",
             "objeto": "Renta Mixta",
             "sociedad_gerente": "CICLO NOVA ASSET MANAGEMENT S.A.",
             "sociedad_depositaria": "Banco Comafi S.A.",
             "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/21E88065-2AAA-4E09-9561-AB3785F2DF06",
+            "fecha_iso": "2026-12-21"
+        },
+        {
+            "fecha": "21 dic. 2026",
+            "denominacion": "Allaria Calificado Iv Fci",
+            "objeto": "Renta Mixta",
+            "sociedad_gerente": "ALLARIA FONDOS ADMINISTRADOS SGFCI S.A.",
+            "sociedad_depositaria": "Banco de Valores S.A.",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/B5B50234-D2F4-4324-AA8D-0E4855D53446",
             "fecha_iso": "2026-12-21"
         },
         {
@@ -234,15 +234,6 @@
         },
         {
             "fecha": "10 dic. 2026",
-            "denominacion": "Axis Rosental Pesos Premium",
-            "objeto": "Renta Mixta",
-            "sociedad_gerente": "Axis Sociedad Gerente de Fondos Comunes de inversión S.A.",
-            "sociedad_depositaria": "Banco Comafi S.A.",
-            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/D7786094-6F2F-4760-AFE4-43022FC619A1",
-            "fecha_iso": "2026-12-10"
-        },
-        {
-            "fecha": "10 dic. 2026",
             "denominacion": "Cocos Pesos Ágiles Fci",
             "objeto": "Renta Fija",
             "sociedad_gerente": "COCOS ASSET MANAGEMENT S.A.",
@@ -251,13 +242,13 @@
             "fecha_iso": "2026-12-10"
         },
         {
-            "fecha": "2 dic. 2026",
-            "denominacion": "Mills M1000 Balanceado Ii Pesos Fci",
-            "objeto": "Renta Fija",
-            "sociedad_gerente": "MILLS ASSET MANAGEMENT S. A.",
-            "sociedad_depositaria": "Banco de Valores S.A.",
-            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/E3D86C85-15F7-4BED-8080-08B6380B73CB",
-            "fecha_iso": "2026-12-02"
+            "fecha": "10 dic. 2026",
+            "denominacion": "Axis Rosental Pesos Premium",
+            "objeto": "Renta Mixta",
+            "sociedad_gerente": "Axis Sociedad Gerente de Fondos Comunes de inversión S.A.",
+            "sociedad_depositaria": "Banco Comafi S.A.",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/D7786094-6F2F-4760-AFE4-43022FC619A1",
+            "fecha_iso": "2026-12-10"
         },
         {
             "fecha": "2 dic. 2026",
@@ -269,13 +260,13 @@
             "fecha_iso": "2026-12-02"
         },
         {
-            "fecha": "1 dic. 2026",
-            "denominacion": "Único Liquidez Dólares",
-            "objeto": "Mercado de Dinero",
-            "sociedad_gerente": "COMAFI ADMINISTRADORA DE INVERSIONES S.G.F.C.I. S.A.U.",
-            "sociedad_depositaria": "Banco Comafi S.A.",
-            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/5CF646EA-9262-42FE-BF57-F40AD3F7BF68",
-            "fecha_iso": "2026-12-01"
+            "fecha": "2 dic. 2026",
+            "denominacion": "Mills M1000 Balanceado Ii Pesos Fci",
+            "objeto": "Renta Fija",
+            "sociedad_gerente": "MILLS ASSET MANAGEMENT S. A.",
+            "sociedad_depositaria": "Banco de Valores S.A.",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/E3D86C85-15F7-4BED-8080-08B6380B73CB",
+            "fecha_iso": "2026-12-02"
         },
         {
             "fecha": "1 dic. 2026",
@@ -284,6 +275,15 @@
             "sociedad_gerente": "Argenfunds S.A.",
             "sociedad_depositaria": "Banco Macro Bansud S.A.",
             "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/2B80E207-7139-47FC-83F0-E8E55DFE2610",
+            "fecha_iso": "2026-12-01"
+        },
+        {
+            "fecha": "1 dic. 2026",
+            "denominacion": "Único Liquidez Dólares",
+            "objeto": "Mercado de Dinero",
+            "sociedad_gerente": "COMAFI ADMINISTRADORA DE INVERSIONES S.G.F.C.I. S.A.U.",
+            "sociedad_depositaria": "Banco Comafi S.A.",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/5CF646EA-9262-42FE-BF57-F40AD3F7BF68",
             "fecha_iso": "2026-12-01"
         },
         {

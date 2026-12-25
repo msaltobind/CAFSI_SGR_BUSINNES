@@ -1,7 +1,7 @@
 {
-    "fecha_actualizacion": "24/12/2026 09:11:06",
-    "archivo_origen": "20261223_Planilla_Diaria_A.xlsx",
-    "resumen_ia": "<p><i>El servicio de análisis competitivo de IA se encuentra temporalmente fuera de servicio.</i></p>",
+    "fecha_actualizacion": "25/12/2026 08:57:18",
+    "archivo_origen": "20261224_Planilla_Diaria_A.xlsx",
+    "resumen_ia": "<p><b>Análisis de Posicionamiento Competitivo - Rol Sociedad Depositaria (Cierre de Hoy):</b> En el segmento <b>ARS</b>, Banco Industrial (BIND) lidera sólidos volúmenes con un AUM de 12.85 billones, ubicándose estratégicamente entre Banco de Valores (14.10 billones) y Banco Comafi (11.10 billones). Sin embargo, en las denominaciones en <b>USD</b> y <b>USB</b>, BIND registra un AUM de 0.00 billones, quedando rezagados frente a la presencia activa de Banco de Valores y Banco Comafi en moneda extranjera. Las carteras en distintas monedas se mantienen estrictamente segmentadas y no son acumulables.</p>\n\n<p><b>Estrategia de Precios y Lectura de Mercado:</b> Nuestra estructura de honorarios en <b>ARS</b> opera con una agresividad notable, registrando un Fee promedio de 0.057%, significativamente por debajo de Banco de Valores (0.110%) y Banco Comafi (0.127%). En <b>USD</b>, BIND replica esta política de eficiencia con un Fee de 0.052% frente al ~0.10% de la competencia. Esta estrategia de precios diferencial posiciona a BIND como el actor más competitivo del mercado en costos, traccionando volumen y captación en ARS, aunque exige evaluar si este diferencial erosiona rentabilidad o si funciona como un vector óptimo de penetración que debemos replicar para capturar cuota en el segmento en moneda extranjera (USD/USB).</p>",
     "fondos": [
         {
             "Fondo": "BAVSA Renta Balanceado IX - Clase A",
@@ -305,7 +305,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 10248776758.42,
+            "Patrimonio": 10248080407.19,
             "Hon_SG": 2.1101,
             "Hon_SD": 0.2377
         },
@@ -314,7 +314,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 15188142256.68,
+            "Patrimonio": 15185356197.54,
             "Hon_SG": 2.1815,
             "Hon_SD": 0.2437
         },
@@ -323,7 +323,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 81413567.36,
+            "Patrimonio": 83155419.15,
             "Hon_SG": 4.772,
             "Hon_SD": 0.533
         },
@@ -341,7 +341,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 55209120.52,
+            "Patrimonio": 55200907.65,
             "Hon_SG": 4.7764,
             "Hon_SD": 0.5335
         },
@@ -350,7 +350,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 1359044.24,
+            "Patrimonio": 1358841.8,
             "Hon_SG": 4.772,
             "Hon_SD": 0.533
         },
@@ -359,7 +359,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 3038980334.1,
+            "Patrimonio": 3038773847.21,
             "Hon_SG": 2.1389,
             "Hon_SD": 0.2377
         },
@@ -368,7 +368,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 12231429630.38,
+            "Patrimonio": 12229654698.35,
             "Hon_SG": 4.3982,
             "Hon_SD": 0.4912
         },
@@ -377,7 +377,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 3587162.96,
+            "Patrimonio": 3686025.16,
             "Hon_SG": 4.772,
             "Hon_SD": 0.533
         },
@@ -395,7 +395,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 11867.91,
+            "Patrimonio": 11866.15,
             "Hon_SG": 4.772,
             "Hon_SD": 0.533
         },
@@ -431,7 +431,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 5776779586.49,
+            "Patrimonio": 5776385499.63,
             "Hon_SG": 2.279,
             "Hon_SD": 0.1688
         },
@@ -440,7 +440,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 17959445987.97,
+            "Patrimonio": 17956985790.78,
             "Hon_SG": 4.4562,
             "Hon_SD": 0.4977
         },
@@ -458,7 +458,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 103675.12,
+            "Patrimonio": 103660.92,
             "Hon_SG": 4.4562,
             "Hon_SD": 0.4977
         },
@@ -485,7 +485,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 58628511.41,
+            "Patrimonio": 58620478.94,
             "Hon_SG": 4.4562,
             "Hon_SD": 0.4977
         },
@@ -719,7 +719,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 1594763940.82,
+            "Patrimonio": 1594600109.26,
             "Hon_SG": 3.5,
             "Hon_SD": 0.2
         },
@@ -728,7 +728,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 694463080.28,
+            "Patrimonio": 694414637.03,
             "Hon_SG": 2.3,
             "Hon_SD": 0.2
         },
@@ -1034,7 +1034,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Ciudad Administradora de Activos S.A.U.",
             "Sociedad_Depositaria": "Banco Ciudad de Buenos Aires",
-            "Patrimonio": 1478472960.71,
+            "Patrimonio": 1478345448.49,
             "Hon_SG": 3.84,
             "Hon_SD": 0.15
         },
@@ -1043,7 +1043,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Ciudad Administradora de Activos S.A.U.",
             "Sociedad_Depositaria": "Banco Ciudad de Buenos Aires",
-            "Patrimonio": 985765563.59,
+            "Patrimonio": 985717867.95,
             "Hon_SG": 2.44,
             "Hon_SD": 0.15
         },
@@ -1214,7 +1214,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 49285520379.01,
+            "Patrimonio": 49285571567.9,
             "Hon_SG": 3.145,
             "Hon_SD": 0.555
         },
@@ -1223,7 +1223,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 29348535717.43,
+            "Patrimonio": 29348535720.0,
             "Hon_SG": 2.125,
             "Hon_SD": 0.375
         },
@@ -1241,7 +1241,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 32765644094.64,
+            "Patrimonio": 32765648716.35,
             "Hon_SG": 3.145,
             "Hon_SD": 0.555
         },
@@ -1538,7 +1538,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 25369249947.53,
+            "Patrimonio": 25386193929.0,
             "Hon_SG": 3.285,
             "Hon_SD": 0.365
         },
@@ -1547,7 +1547,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 11404847527.52,
+            "Patrimonio": 11386169237.87,
             "Hon_SG": 1.8,
             "Hon_SD": 0.2
         },
@@ -1556,7 +1556,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 3009675775.35,
+            "Patrimonio": 3008066094.15,
             "Hon_SG": 3.285,
             "Hon_SD": 0.365
         },
@@ -1565,7 +1565,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 830479265.46,
+            "Patrimonio": 840479265.44,
             "Hon_SG": 1.8,
             "Hon_SD": 0.2
         },
@@ -1736,7 +1736,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 153240177740.44,
+            "Patrimonio": 153240177740.63,
             "Hon_SG": 0.9719,
             "Hon_SD": 2.9881
         },
@@ -1781,7 +1781,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 102982311064.75,
+            "Patrimonio": 102982311063.46,
             "Hon_SG": 0.9719,
             "Hon_SD": 2.9881
         },
@@ -1826,7 +1826,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 2542336411.29,
+            "Patrimonio": 2542336411.28,
             "Hon_SG": 1.9124,
             "Hon_SD": 2.0477
         },
@@ -1997,7 +1997,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 213877044574.12,
+            "Patrimonio": 214715137171.45,
             "Hon_SG": 0.279,
             "Hon_SD": 0.021
         },
@@ -2209,20 +2209,11 @@
             "Hon_SD": 0.0908
         },
         {
-            "Fondo": "Delta Internacional - Clase I",
-            "Moneda": "USB",
-            "Sociedad_Gerente": "Delta Asset Management S.A.",
-            "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 0.0,
-            "Hon_SG": 2.5,
-            "Hon_SD": 0.0908
-        },
-        {
             "Fondo": "Alpha Latam - Clase J",
             "Moneda": "USB",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 5979.48,
+            "Patrimonio": 5979.0,
             "Hon_SG": 2.5207,
             "Hon_SD": 0.2493
         },
@@ -2231,7 +2222,7 @@
             "Moneda": "USB",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 545862.17,
+            "Patrimonio": 545784.99,
             "Hon_SG": 4.5134,
             "Hon_SD": 0.4464
         },
@@ -2303,7 +2294,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 2727.72,
+            "Patrimonio": 2727.31,
             "Hon_SG": 4.772,
             "Hon_SD": 0.533
         },
@@ -2564,7 +2555,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 73874484.27,
+            "Patrimonio": 73871144.64,
             "Hon_SG": 0.85,
             "Hon_SD": 0.15
         },
@@ -2686,11 +2677,20 @@
             "Hon_SD": 0.0908
         },
         {
+            "Fondo": "Delta Internacional - Clase I",
+            "Moneda": "USD",
+            "Sociedad_Gerente": "Delta Asset Management S.A.",
+            "Sociedad_Depositaria": "Banco de Valores S.A.",
+            "Patrimonio": 0.0,
+            "Hon_SG": 2.5,
+            "Hon_SD": 0.0908
+        },
+        {
             "Fondo": "Alpha Latam - Clase A",
             "Moneda": "USD",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 1581723.0,
+            "Patrimonio": 1581594.91,
             "Hon_SG": 2.5207,
             "Hon_SD": 0.2493
         },
@@ -2699,7 +2699,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 15272608.58,
+            "Patrimonio": 15270454.27,
             "Hon_SG": 4.5134,
             "Hon_SD": 0.4464
         },
@@ -2708,7 +2708,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 4953733.68,
+            "Patrimonio": 4953184.66,
             "Hon_SG": 3.5473,
             "Hon_SD": 0.3508
         },
@@ -2744,7 +2744,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 921271.88,
+            "Patrimonio": 921134.61,
             "Hon_SG": 4.773,
             "Hon_SD": 0.4721
         },
@@ -3167,7 +3167,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 100464405980.17,
+            "Patrimonio": 100471007708.97,
             "Hon_SG": 2.1458,
             "Hon_SD": 0.2412
         },
@@ -3176,7 +3176,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 15384835647.44,
+            "Patrimonio": 15385842835.38,
             "Hon_SG": 2.1548,
             "Hon_SD": 0.2415
         },
@@ -3185,7 +3185,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 100747432481.8,
+            "Patrimonio": 100757414239.97,
             "Hon_SG": 2.8164,
             "Hon_SD": 0.3156
         },
@@ -3194,7 +3194,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 5453877284.73,
+            "Patrimonio": 5454234549.33,
             "Hon_SG": 2.1458,
             "Hon_SD": 0.2412
         },
@@ -3203,7 +3203,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 227125769.62,
+            "Patrimonio": 227136041.91,
             "Hon_SG": 2.8164,
             "Hon_SD": 0.3156
         },
@@ -3212,7 +3212,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 33655058.3,
+            "Patrimonio": 33656574.86,
             "Hon_SG": 2.8164,
             "Hon_SD": 0.3156
         },
@@ -3662,7 +3662,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 2873226766.75,
+            "Patrimonio": 2872984197.1,
             "Hon_SG": 2.64,
             "Hon_SD": 0.36
         },
@@ -3671,7 +3671,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 56340381512.44,
+            "Patrimonio": 56342056184.6,
             "Hon_SG": 2.78,
             "Hon_SD": 0.17
         },
@@ -3680,7 +3680,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 25478583135.25,
+            "Patrimonio": 25479753192.3,
             "Hon_SG": 2.19,
             "Hon_SD": 0.17
         },
@@ -3689,7 +3689,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 50383065313.4,
+            "Patrimonio": 50385530186.05,
             "Hon_SG": 2.08,
             "Hon_SD": 0.17
         },
@@ -3707,7 +3707,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 5446572381.59,
+            "Patrimonio": 5446120792.23,
             "Hon_SG": 2.9,
             "Hon_SD": 0.1
         },
@@ -3716,7 +3716,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 13765373787.56,
+            "Patrimonio": 13764421412.42,
             "Hon_SG": 2.4,
             "Hon_SD": 0.1
         },
@@ -4238,7 +4238,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Ciudad Administradora de Activos S.A.U.",
             "Sociedad_Depositaria": "Banco Ciudad de Buenos Aires",
-            "Patrimonio": 29601989869.96,
+            "Patrimonio": 29604372591.3,
             "Hon_SG": 2.92,
             "Hon_SD": 0.15
         },
@@ -4247,7 +4247,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Ciudad Administradora de Activos S.A.U.",
             "Sociedad_Depositaria": "Banco Ciudad de Buenos Aires",
-            "Patrimonio": 233636220947.41,
+            "Patrimonio": 233659913075.27,
             "Hon_SG": 2.17,
             "Hon_SD": 0.15
         },
@@ -4472,7 +4472,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 350366305748.65,
+            "Patrimonio": 350366314088.94,
             "Hon_SG": 2.5075,
             "Hon_SD": 0.4425
         },
@@ -4481,7 +4481,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 197878274768.05,
+            "Patrimonio": 197878275772.58,
             "Hon_SG": 2.04,
             "Hon_SD": 0.36
         },
@@ -4490,7 +4490,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 259996188185.59,
+            "Patrimonio": 259996188244.15,
             "Hon_SG": 1.7,
             "Hon_SD": 0.3
         },
@@ -4499,7 +4499,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 334069463258.84,
+            "Patrimonio": 334069464937.92,
             "Hon_SG": 2.5075,
             "Hon_SD": 0.4425
         },
@@ -4508,7 +4508,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 150124915647.04,
+            "Patrimonio": 150124915703.9,
             "Hon_SG": 2.04,
             "Hon_SD": 0.36
         },
@@ -4517,7 +4517,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 281961322824.81,
+            "Patrimonio": 281961322831.74,
             "Hon_SG": 1.7,
             "Hon_SD": 0.3
         },
@@ -4679,7 +4679,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Delta Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 23285236918.06,
+            "Patrimonio": 23275215428.18,
             "Hon_SG": 2.0,
             "Hon_SD": 0.121
         },
@@ -5840,7 +5840,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 16974203469.0,
+            "Patrimonio": 16958188531.3,
             "Hon_SG": 2.25,
             "Hon_SD": 0.25
         },
@@ -5849,7 +5849,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 50114796098.78,
+            "Patrimonio": 50052596098.79,
             "Hon_SG": 1.8,
             "Hon_SD": 0.2
         },
@@ -5876,7 +5876,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 104081073064.73,
+            "Patrimonio": 104274328266.81,
             "Hon_SG": 2.475,
             "Hon_SD": 0.275
         },
@@ -5885,7 +5885,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 203443498391.93,
+            "Patrimonio": 200393576596.98,
             "Hon_SG": 1.845,
             "Hon_SD": 0.205
         },
@@ -5903,7 +5903,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 10818844460.96,
+            "Patrimonio": 10778310544.39,
             "Hon_SG": 2.475,
             "Hon_SD": 0.275
         },
@@ -5912,7 +5912,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 86336995702.5,
+            "Patrimonio": 86211391242.78,
             "Hon_SG": 2.25,
             "Hon_SD": 0.25
         },
@@ -5930,7 +5930,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 36932833928.88,
+            "Patrimonio": 36891796451.56,
             "Hon_SG": 2.655,
             "Hon_SD": 0.295
         },
@@ -5939,7 +5939,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 89255257224.16,
+            "Patrimonio": 88991042806.69,
             "Hon_SG": 2.16,
             "Hon_SD": 0.24
         },
@@ -6182,7 +6182,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 939219015044.77,
+            "Patrimonio": 939219015044.49,
             "Hon_SG": 0.7319,
             "Hon_SD": 2.2681
         },
@@ -6191,7 +6191,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 62767782779.67,
+            "Patrimonio": 62767782779.68,
             "Hon_SG": 1.0679,
             "Hon_SD": 1.1822
         },
@@ -7721,7 +7721,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 6188351978.85,
+            "Patrimonio": 6187943377.84,
             "Hon_SG": 2.0044,
             "Hon_SD": 0.2004
         },
@@ -7730,7 +7730,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 13571201540.35,
+            "Patrimonio": 13570030326.74,
             "Hon_SG": 2.7731,
             "Hon_SD": 0.3106
         },
@@ -7748,7 +7748,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 7068.8,
+            "Patrimonio": 7068.31,
             "Hon_SG": 2.2229,
             "Hon_SD": 0.249
         },
@@ -7775,7 +7775,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 23791067.86,
+            "Patrimonio": 23789015.23,
             "Hon_SG": 2.7731,
             "Hon_SD": 0.3106
         },
@@ -7784,7 +7784,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 39593705779.34,
+            "Patrimonio": 39591319310.25,
             "Hon_SG": 1.7499,
             "Hon_SD": 0.1972
         },
@@ -7793,7 +7793,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 5263491959.78,
+            "Patrimonio": 5263037713.28,
             "Hon_SG": 2.5671,
             "Hon_SD": 0.2885
         },
@@ -7811,7 +7811,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 188.13,
+            "Patrimonio": 188.11,
             "Hon_SG": 2.18,
             "Hon_SD": 0.245
         },
@@ -7838,7 +7838,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 25055587.71,
+            "Patrimonio": 25053424.49,
             "Hon_SG": 2.5671,
             "Hon_SD": 0.2885
         },
@@ -7856,7 +7856,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 388791436.21,
+            "Patrimonio": 388757882.98,
             "Hon_SG": 2.7911,
             "Hon_SD": 0.3133
         },
@@ -7892,7 +7892,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 50482089072.58,
+            "Patrimonio": 50478755897.36,
             "Hon_SG": 2.0146,
             "Hon_SD": 0.2264
         },
@@ -7901,7 +7901,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 24233563826.61,
+            "Patrimonio": 24230972491.28,
             "Hon_SG": 2.6716,
             "Hon_SD": 0.2994
         },
@@ -7910,7 +7910,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 420860204.92,
+            "Patrimonio": 420823650.36,
             "Hon_SG": 2.686,
             "Hon_SD": 0.301
         },
@@ -7919,7 +7919,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 50724.11,
+            "Patrimonio": 50720.76,
             "Hon_SG": 2.1458,
             "Hon_SD": 0.2412
         },
@@ -7928,7 +7928,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 311186547.47,
+            "Patrimonio": 311101930.31,
             "Hon_SG": 8.696,
             "Hon_SD": 0.969
         },
@@ -7937,7 +7937,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 43339942370.74,
+            "Patrimonio": 43337086684.13,
             "Hon_SG": 2.1458,
             "Hon_SD": 0.2412
         },
@@ -7946,7 +7946,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 397586650.65,
+            "Patrimonio": 397478539.78,
             "Hon_SG": 8.759,
             "Hon_SD": 0.976
         },
@@ -8072,7 +8072,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 12582879864.91,
+            "Patrimonio": 12581817457.04,
             "Hon_SG": 2.64,
             "Hon_SD": 0.36
         },
@@ -8081,7 +8081,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 20170317199.74,
+            "Patrimonio": 20169019013.51,
             "Hon_SG": 1.91,
             "Hon_SD": 0.36
         },
@@ -8090,7 +8090,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 1411534105.26,
+            "Patrimonio": 1411414927.43,
             "Hon_SG": 2.64,
             "Hon_SD": 0.36
         },
@@ -8360,7 +8360,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 86645597042.88,
+            "Patrimonio": 86645598929.35,
             "Hon_SG": 2.5075,
             "Hon_SD": 0.4425
         },
@@ -8369,7 +8369,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 31582458457.54,
+            "Patrimonio": 31582458514.92,
             "Hon_SG": 2.125,
             "Hon_SD": 0.375
         },
@@ -8639,7 +8639,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 5240290880.47,
+            "Patrimonio": 5481707453.77,
             "Hon_SG": 2.655,
             "Hon_SD": 0.295
         },
@@ -8648,7 +8648,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 17589398161.93,
+            "Patrimonio": 17638874811.41,
             "Hon_SG": 2.16,
             "Hon_SD": 0.24
         },
@@ -8864,7 +8864,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 407435114176.67,
+            "Patrimonio": 407435114176.25,
             "Hon_SG": 0.7319,
             "Hon_SD": 2.2681
         },
@@ -9224,7 +9224,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Adcap Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 34495426108.74,
+            "Patrimonio": 34505426108.74,
             "Hon_SG": 2.02,
             "Hon_SD": 0.121
         },
@@ -9674,7 +9674,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 6118482485.52,
+            "Patrimonio": 6118113700.29,
             "Hon_SG": 1.8306,
             "Hon_SD": 0.2064
         },
@@ -9683,7 +9683,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 12033846781.34,
+            "Patrimonio": 12032808243.89,
             "Hon_SG": 2.7121,
             "Hon_SD": 0.3038
         },
@@ -9701,7 +9701,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 6307.35,
+            "Patrimonio": 6306.74,
             "Hon_SG": 3.035,
             "Hon_SD": 0.34
         },
@@ -9719,7 +9719,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 81025941852.42,
+            "Patrimonio": 81020591922.0,
             "Hon_SG": 1.9713,
             "Hon_SD": 0.222
         },
@@ -9728,7 +9728,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 57716880741.48,
+            "Patrimonio": 57711899695.7,
             "Hon_SG": 2.6827,
             "Hon_SD": 0.3004
         },
@@ -9746,7 +9746,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 34100348.69,
+            "Patrimonio": 34097404.84,
             "Hon_SG": 2.6827,
             "Hon_SD": 0.3004
         },
@@ -9755,7 +9755,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 6269492.52,
+            "Patrimonio": 6268843.45,
             "Hon_SG": 3.215,
             "Hon_SD": 0.36
         },
@@ -9764,7 +9764,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 383014036.95,
+            "Patrimonio": 382909888.64,
             "Hon_SG": 8.885,
             "Hon_SD": 0.99
         },
@@ -9773,7 +9773,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 5162006685.37,
+            "Patrimonio": 5160603043.81,
             "Hon_SG": 8.885,
             "Hon_SD": 0.99
         },
@@ -9782,7 +9782,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 46099864197.57,
+            "Patrimonio": 46097938431.1,
             "Hon_SG": 2.1458,
             "Hon_SD": 0.2412
         },
@@ -9791,7 +9791,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 41485024860.22,
+            "Patrimonio": 41484060351.09,
             "Hon_SG": 2.801,
             "Hon_SD": 0.3137
         },
@@ -10268,7 +10268,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 16930334025.76,
+            "Patrimonio": 16938488359.59,
             "Hon_SG": 2.6,
             "Hon_SD": 0.095
         },
@@ -10277,7 +10277,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 1238419734.28,
+            "Patrimonio": 1241732169.17,
             "Hon_SG": 2.6,
             "Hon_SD": 0.095
         },
@@ -10286,7 +10286,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 29455276.97,
+            "Patrimonio": 29536091.78,
             "Hon_SG": 2.1,
             "Hon_SD": 0.095
         },
@@ -10331,7 +10331,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 35877645.57,
+            "Patrimonio": 35975986.56,
             "Hon_SG": 5.0,
             "Hon_SD": 0.095
         },
@@ -10358,7 +10358,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 4916236965.22,
+            "Patrimonio": 4931240285.49,
             "Hon_SG": 2.75,
             "Hon_SD": 0.095
         },
@@ -10385,7 +10385,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 26243735784.24,
+            "Patrimonio": 26414929193.88,
             "Hon_SG": 2.25,
             "Hon_SD": 0.095
         },
@@ -10394,7 +10394,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 3963526811.58,
+            "Patrimonio": 3972022863.13,
             "Hon_SG": 2.15,
             "Hon_SD": 0.095
         },
@@ -10403,7 +10403,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 8486557147.37,
+            "Patrimonio": 8504865219.37,
             "Hon_SG": 2.05,
             "Hon_SD": 0.095
         },
@@ -10412,7 +10412,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 1685261.9,
+            "Patrimonio": 1688909.23,
             "Hon_SG": 2.0,
             "Hon_SD": 0.095
         },
@@ -10754,7 +10754,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 4153683197.13,
+            "Patrimonio": 4153332531.21,
             "Hon_SG": 2.64,
             "Hon_SD": 0.36
         },
@@ -10763,7 +10763,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 13663047298.84,
+            "Patrimonio": 13662115231.68,
             "Hon_SG": 2.05,
             "Hon_SD": 0.36
         },
@@ -10772,7 +10772,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 2257210.3,
+            "Patrimonio": 2257046.68,
             "Hon_SG": 2.4,
             "Hon_SD": 0.2
         },
@@ -10781,7 +10781,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 48498487178.46,
+            "Patrimonio": 48495837057.21,
             "Hon_SG": 1.75,
             "Hon_SD": 0.2
         },
@@ -10790,7 +10790,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 640423450.55,
+            "Patrimonio": 640369391.07,
             "Hon_SG": 2.64,
             "Hon_SD": 0.36
         },
@@ -10799,7 +10799,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 613833119.35,
+            "Patrimonio": 613793581.72,
             "Hon_SG": 1.91,
             "Hon_SD": 0.36
         },
@@ -11357,7 +11357,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Ciudad Administradora de Activos S.A.U.",
             "Sociedad_Depositaria": "Banco Ciudad de Buenos Aires",
-            "Patrimonio": 16606935390.75,
+            "Patrimonio": 16606410417.65,
             "Hon_SG": 3.44,
             "Hon_SD": 0.15
         },
@@ -11366,7 +11366,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Ciudad Administradora de Activos S.A.U.",
             "Sociedad_Depositaria": "Banco Ciudad de Buenos Aires",
-            "Patrimonio": 78225013511.61,
+            "Patrimonio": 78224866546.4,
             "Hon_SG": 2.35,
             "Hon_SD": 0.15
         },
@@ -11528,7 +11528,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 29243473656.37,
+            "Patrimonio": 29243473732.1,
             "Hon_SG": 2.5075,
             "Hon_SD": 0.4425
         },
@@ -11537,7 +11537,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 17810751815.81,
+            "Patrimonio": 17810751817.3,
             "Hon_SG": 2.125,
             "Hon_SD": 0.375
         },
@@ -11564,7 +11564,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 126548343982.4,
+            "Patrimonio": 126548344721.54,
             "Hon_SG": 2.5075,
             "Hon_SD": 0.4425
         },
@@ -11573,7 +11573,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 47549199165.81,
+            "Patrimonio": 47549199172.29,
             "Hon_SG": 2.125,
             "Hon_SD": 0.375
         },
@@ -13256,7 +13256,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 20987333096.72,
+            "Patrimonio": 20984577685.39,
             "Hon_SG": 2.655,
             "Hon_SD": 0.295
         },
@@ -13265,7 +13265,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 27770237655.15,
+            "Patrimonio": 27794313022.71,
             "Hon_SG": 2.16,
             "Hon_SD": 0.24
         },
@@ -14102,7 +14102,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 84018688021.14,
+            "Patrimonio": 84018688020.86,
             "Hon_SG": 0.7319,
             "Hon_SD": 2.2681
         },
@@ -14147,7 +14147,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 250430038874.82,
+            "Patrimonio": 250430038875.03,
             "Hon_SG": 0.7319,
             "Hon_SD": 2.2681
         },
@@ -15101,7 +15101,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 421802599.1,
+            "Patrimonio": 422467765.27,
             "Hon_SG": 0.65,
             "Hon_SD": 0.095
         },
@@ -15110,7 +15110,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 29139738.46,
+            "Patrimonio": 29171676.43,
             "Hon_SG": 0.6,
             "Hon_SD": 0.095
         },
@@ -15119,7 +15119,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 30830497.48,
+            "Patrimonio": 30864272.61,
             "Hon_SG": 0.6,
             "Hon_SD": 0.095
         },
@@ -15137,7 +15137,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 3948.35,
+            "Patrimonio": 3952.73,
             "Hon_SG": 0.5,
             "Hon_SD": 0.095
         },
@@ -15803,7 +15803,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 72539801.38,
+            "Patrimonio": 71194912.37,
             "Hon_SG": 0.5625,
             "Hon_SD": 0.0625
         },
@@ -15812,7 +15812,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 21075405.16,
+            "Patrimonio": 21045014.94,
             "Hon_SG": 0.4725,
             "Hon_SD": 0.0525
         },
@@ -16379,7 +16379,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 5151645.24,
+            "Patrimonio": 5151360.07,
             "Hon_SG": 1.679,
             "Hon_SD": 0.1661
         },
@@ -16388,7 +16388,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 30845657.67,
+            "Patrimonio": 30842994.1,
             "Hon_SG": 2.7201,
             "Hon_SD": 0.269
         },
@@ -16397,7 +16397,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 11212410.96,
+            "Patrimonio": 11211643.3,
             "Hon_SG": 2.148,
             "Hon_SD": 0.2124
         },
@@ -16406,7 +16406,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 3380468.0,
+            "Patrimonio": 3380279.16,
             "Hon_SG": 1.7156,
             "Hon_SD": 0.1697
         },
@@ -16415,7 +16415,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 99539.95,
+            "Patrimonio": 99530.34,
             "Hon_SG": 3.044,
             "Hon_SD": 0.3011
         },
@@ -16433,7 +16433,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 4446485.13,
+            "Patrimonio": 4446057.12,
             "Hon_SG": 3.044,
             "Hon_SD": 0.3011
         },
@@ -16451,7 +16451,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 40397996.53,
+            "Patrimonio": 40397380.02,
             "Hon_SG": 0.5772,
             "Hon_SD": 0.066
         },
@@ -16460,7 +16460,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 116182556.65,
+            "Patrimonio": 116180150.72,
             "Hon_SG": 0.7484,
             "Hon_SD": 0.085
         },
@@ -16478,7 +16478,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 9742584.59,
+            "Patrimonio": 9742386.02,
             "Hon_SG": 0.7484,
             "Hon_SD": 0.085
         },
@@ -16910,7 +16910,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 23154223.72,
+            "Patrimonio": 23102508.74,
             "Hon_SG": 0.5625,
             "Hon_SD": 0.0625
         },
@@ -16919,7 +16919,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 3699738.88,
+            "Patrimonio": 3679738.88,
             "Hon_SG": 0.4725,
             "Hon_SD": 0.0525
         },
@@ -16928,7 +16928,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 918805.62,
+            "Patrimonio": 843024.3,
             "Hon_SG": 0.6525,
             "Hon_SD": 0.0725
         },
@@ -16937,7 +16937,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 28349074.57,
+            "Patrimonio": 28312830.43,
             "Hon_SG": 0.9225,
             "Hon_SD": 0.1025
         },
@@ -16946,7 +16946,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 3906342.74,
+            "Patrimonio": 3903650.26,
             "Hon_SG": 0.4725,
             "Hon_SD": 0.0525
         },
@@ -18107,7 +18107,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 15676246.37,
+            "Patrimonio": 15675721.46,
             "Hon_SG": 1.1,
             "Hon_SD": 0.1
         },
@@ -18116,7 +18116,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 2856823.98,
+            "Patrimonio": 2856744.12,
             "Hon_SG": 0.9,
             "Hon_SD": 0.1
         },
@@ -18125,7 +18125,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 102314.28,
+            "Patrimonio": 102310.85,
             "Hon_SG": 1.1,
             "Hon_SD": 0.1
         },
@@ -18134,7 +18134,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 48160.14,
+            "Patrimonio": 48158.79,
             "Hon_SG": 0.9,
             "Hon_SD": 0.1
         },
@@ -18359,7 +18359,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Ciudad Administradora de Activos S.A.U.",
             "Sociedad_Depositaria": "Banco Ciudad de Buenos Aires",
-            "Patrimonio": 11827540.21,
+            "Patrimonio": 11827254.77,
             "Hon_SG": 0.9,
             "Hon_SD": 0.05
         },
@@ -18368,7 +18368,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Ciudad Administradora de Activos S.A.U.",
             "Sociedad_Depositaria": "Banco Ciudad de Buenos Aires",
-            "Patrimonio": 1941580.29,
+            "Patrimonio": 1941547.93,
             "Hon_SG": 0.65,
             "Hon_SD": 0.05
         },
@@ -18377,7 +18377,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Ciudad Administradora de Activos S.A.U.",
             "Sociedad_Depositaria": "Banco Ciudad de Buenos Aires",
-            "Patrimonio": 6333836.58,
+            "Patrimonio": 6333568.3,
             "Hon_SG": 1.43,
             "Hon_SD": 0.15
         },
@@ -18386,7 +18386,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Ciudad Administradora de Activos S.A.U.",
             "Sociedad_Depositaria": "Banco Ciudad de Buenos Aires",
-            "Patrimonio": 60963.76,
+            "Patrimonio": 60961.73,
             "Hon_SG": 1.12,
             "Hon_SD": 0.15
         },
@@ -18512,7 +18512,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 223038365.78,
+            "Patrimonio": 223038368.42,
             "Hon_SG": 0.85,
             "Hon_SD": 0.15
         },
@@ -19358,7 +19358,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 22621639.82,
+            "Patrimonio": 22681014.3,
             "Hon_SG": 0.72,
             "Hon_SD": 0.08
         },
@@ -19367,7 +19367,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 9918196.23,
+            "Patrimonio": 9943196.23,
             "Hon_SG": 0.54,
             "Hon_SD": 0.06
         },
@@ -19376,7 +19376,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 995411.16,
+            "Patrimonio": 921709.58,
             "Hon_SG": 0.63,
             "Hon_SD": 0.07
         },
@@ -19385,7 +19385,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 10629272.64,
+            "Patrimonio": 10615030.48,
             "Hon_SG": 0.9225,
             "Hon_SD": 0.1025
         },
@@ -19394,7 +19394,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 402744.32,
+            "Patrimonio": 403944.32,
             "Hon_SG": 0.4725,
             "Hon_SD": 0.0525
         },
@@ -19799,7 +19799,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Delta Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 38360098.05,
+            "Patrimonio": 38350098.05,
             "Hon_SG": 1.0,
             "Hon_SD": 0.121
         },
@@ -21041,7 +21041,7 @@
             "Moneda": "USB",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 573220.73,
+            "Patrimonio": 573171.26,
             "Hon_SG": 2.7201,
             "Hon_SD": 0.269
         },
@@ -21050,7 +21050,7 @@
             "Moneda": "USB",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 5853380.55,
+            "Patrimonio": 5853291.8,
             "Hon_SG": 0.5772,
             "Hon_SD": 0.066
         },
@@ -21176,7 +21176,7 @@
             "Moneda": "USB",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 9544005.89,
+            "Patrimonio": 9543768.57,
             "Hon_SG": 0.731,
             "Hon_SD": 0.1032
         },
@@ -21185,7 +21185,7 @@
             "Moneda": "USB",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 40496122.73,
+            "Patrimonio": 40495013.69,
             "Hon_SG": 0.8135,
             "Hon_SD": 0.1288
         },
@@ -21194,7 +21194,7 @@
             "Moneda": "USB",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 8095558.06,
+            "Patrimonio": 8095364.84,
             "Hon_SG": 0.731,
             "Hon_SD": 0.0812
         },
@@ -21221,7 +21221,7 @@
             "Moneda": "USB",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 32415.25,
+            "Patrimonio": 32414.38,
             "Hon_SG": 0.8135,
             "Hon_SD": 0.1288
         },
@@ -21572,7 +21572,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Adcap Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 567169236.91,
+            "Patrimonio": 557169236.91,
             "Hon_SG": 0.4711,
             "Hon_SD": 0.121
         },
@@ -21599,7 +21599,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 5922578043.4,
+            "Patrimonio": 5922249462.16,
             "Hon_SG": 1.7455,
             "Hon_SD": 0.1967
         },
@@ -21608,7 +21608,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 9514681454.63,
+            "Patrimonio": 9513580097.87,
             "Hon_SG": 3.6435,
             "Hon_SD": 0.4076
         },
@@ -21626,7 +21626,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 585.92,
+            "Patrimonio": 585.85,
             "Hon_SG": 3.6435,
             "Hon_SD": 0.4076
         },
@@ -21653,7 +21653,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 51341432.64,
+            "Patrimonio": 51335494.85,
             "Hon_SG": 3.6435,
             "Hon_SD": 0.4076
         },
@@ -23300,7 +23300,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 1302213504.3,
+            "Patrimonio": 1302064552.87,
             "Hon_SG": 3.4,
             "Hon_SD": 0.34
         },
@@ -23309,7 +23309,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 3398622596.24,
+            "Patrimonio": 3398233850.71,
             "Hon_SG": 3.476,
             "Hon_SD": 0.3886
         },
@@ -23354,7 +23354,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 25769443.54,
+            "Patrimonio": 25766494.53,
             "Hon_SG": 3.476,
             "Hon_SD": 0.3886
         },
@@ -23363,7 +23363,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 2280037750.75,
+            "Patrimonio": 2279801938.39,
             "Hon_SG": 3.0,
             "Hon_SD": 0.3
         },
@@ -23372,7 +23372,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 5636162267.82,
+            "Patrimonio": 5635579349.17,
             "Hon_SG": 3.2078,
             "Hon_SD": 0.3585
         },
@@ -23417,7 +23417,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 7541356.9,
+            "Patrimonio": 7540577.69,
             "Hon_SG": 3.2078,
             "Hon_SD": 0.3585
         },
@@ -23516,7 +23516,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 16309989850.69,
+            "Patrimonio": 16336940155.48,
             "Hon_SG": 2.77,
             "Hon_SD": 0.095
         },
@@ -23525,7 +23525,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 6717047694.45,
+            "Patrimonio": 6724114533.47,
             "Hon_SG": 2.53,
             "Hon_SD": 0.095
         },
@@ -23975,7 +23975,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Industrial Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Industrial S.A.",
-            "Patrimonio": 59019467.97,
+            "Patrimonio": 59055251.9,
             "Hon_SG": 5.1,
             "Hon_SD": 0.05
         },
@@ -23984,7 +23984,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Industrial Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Industrial S.A.",
-            "Patrimonio": 674002100.65,
+            "Patrimonio": 674410752.92,
             "Hon_SG": 3.1,
             "Hon_SD": 0.05
         },
@@ -23993,7 +23993,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Industrial Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Industrial S.A.",
-            "Patrimonio": 98102986.29,
+            "Patrimonio": 98162466.77,
             "Hon_SG": 3.1,
             "Hon_SD": 0.05
         },
@@ -24092,7 +24092,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 237071787900.84,
+            "Patrimonio": 237171829457.07,
             "Hon_SG": 0.9,
             "Hon_SD": 0.1
         },
@@ -26603,7 +26603,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 10012833824.96,
+            "Patrimonio": 9989000589.32,
             "Hon_SG": 2.9475,
             "Hon_SD": 0.3275
         },
@@ -26612,7 +26612,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 8913284824.63,
+            "Patrimonio": 8810084059.44,
             "Hon_SG": 2.25,
             "Hon_SD": 0.25
         },
@@ -26621,7 +26621,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 167306304.08,
+            "Patrimonio": 67407700.57,
             "Hon_SG": 1.3725,
             "Hon_SD": 0.1525
         },
@@ -27233,7 +27233,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 1497930179.6,
+            "Patrimonio": 1497846766.78,
             "Hon_SG": 1.8328,
             "Hon_SD": 0.1972
         },
@@ -27242,7 +27242,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 288412287.66,
+            "Patrimonio": 288378777.48,
             "Hon_SG": 3.8219,
             "Hon_SD": 0.4081
         },
@@ -27737,7 +27737,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 18085035209.48,
+            "Patrimonio": 18085035232.42,
             "Hon_SG": 1.785,
             "Hon_SD": 0.315
         },
@@ -27764,7 +27764,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 5924968050.35,
+            "Patrimonio": 5924968052.32,
             "Hon_SG": 1.785,
             "Hon_SD": 0.315
         },
@@ -27845,7 +27845,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 25288052858.49,
+            "Patrimonio": 25288052858.48,
             "Hon_SG": 0.7319,
             "Hon_SD": 2.2681
         },
@@ -29357,7 +29357,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Investis Asset Management S.A.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Credito y Securitizacion S.A. (BACS)",
-            "Patrimonio": 12467795.95,
+            "Patrimonio": 12467969.29,
             "Hon_SG": 0.85,
             "Hon_SD": 0.15
         },
@@ -29366,7 +29366,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Investis Asset Management S.A.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Credito y Securitizacion S.A. (BACS)",
-            "Patrimonio": 5409750.92,
+            "Patrimonio": 5419129.53,
             "Hon_SG": 0.75,
             "Hon_SD": 0.15
         },
@@ -29375,7 +29375,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Investis Asset Management S.A.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Credito y Securitizacion S.A. (BACS)",
-            "Patrimonio": 1314984.04,
+            "Patrimonio": 1291403.12,
             "Hon_SG": 0.7,
             "Hon_SD": 0.15
         },
@@ -29384,7 +29384,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Investis Asset Management S.A.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Credito y Securitizacion S.A. (BACS)",
-            "Patrimonio": 33007.15,
+            "Patrimonio": 33037.44,
             "Hon_SG": 0.85,
             "Hon_SD": 0.15
         },
@@ -30743,7 +30743,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 20992441374.61,
+            "Patrimonio": 20992177647.6,
             "Hon_SG": 2.0025,
             "Hon_SD": 0.2225
         },
@@ -31157,7 +31157,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 2894957018.52,
+            "Patrimonio": 2895960492.43,
             "Hon_SG": 1.82,
             "Hon_SD": 0.18
         },
@@ -31166,7 +31166,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 752404131.23,
+            "Patrimonio": 752644300.85,
             "Hon_SG": 2.73,
             "Hon_SD": 0.27
         },
@@ -31175,7 +31175,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 1480.5,
+            "Patrimonio": 1480.98,
             "Hon_SG": 2.55,
             "Hon_SD": 0.25
         },
@@ -31193,7 +31193,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 7457374362.2,
+            "Patrimonio": 7460265573.24,
             "Hon_SG": 0.45,
             "Hon_SD": 0.05
         },
@@ -31463,7 +31463,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 8972492981.49,
+            "Patrimonio": 8973533493.65,
             "Hon_SG": 2.0,
             "Hon_SD": 0.16
         },
@@ -31472,7 +31472,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 7777480654.81,
+            "Patrimonio": 7778656651.41,
             "Hon_SG": 0.85,
             "Hon_SD": 0.05
         },
@@ -31994,7 +31994,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Adcap Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 16736830796.58,
+            "Patrimonio": 16760307796.58,
             "Hon_SG": 2.0,
             "Hon_SD": 0.121
         },
@@ -32309,7 +32309,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 2267789381.03,
+            "Patrimonio": 2273269921.13,
             "Hon_SG": 2.88,
             "Hon_SD": 0.32
         },
@@ -32516,7 +32516,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 1719458684.4,
+            "Patrimonio": 1719356025.66,
             "Hon_SG": 1.82,
             "Hon_SD": 0.18
         },
@@ -32525,7 +32525,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 3248104493.16,
+            "Patrimonio": 3248121278.99,
             "Hon_SG": 2.73,
             "Hon_SD": 0.27
         },
@@ -32534,7 +32534,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 709413458.45,
+            "Patrimonio": 709361412.72,
             "Hon_SG": 2.2933,
             "Hon_SD": 0.2248
         },
@@ -32552,7 +32552,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 6225092776.66,
+            "Patrimonio": 6224976950.31,
             "Hon_SG": 0.45,
             "Hon_SD": 0.05
         },
@@ -32570,7 +32570,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 2391498.87,
+            "Patrimonio": 2391290.79,
             "Hon_SG": 2.73,
             "Hon_SD": 0.27
         },
@@ -32606,7 +32606,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 1451879721.94,
+            "Patrimonio": 1449541055.25,
             "Hon_SG": 2.6,
             "Hon_SD": 0.1
         },
@@ -32615,7 +32615,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 21400677967.24,
+            "Patrimonio": 21380473640.8,
             "Hon_SG": 2.1,
             "Hon_SD": 0.1
         },
@@ -33542,7 +33542,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 2452714548.78,
+            "Patrimonio": 2449645348.59,
             "Hon_SG": 2.9205,
             "Hon_SD": 0.3245
         },
@@ -33551,7 +33551,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 134754576.17,
+            "Patrimonio": 139254576.17,
             "Hon_SG": 2.25,
             "Hon_SD": 0.25
         },
@@ -33596,7 +33596,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bull Market Asset Management S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 23015636.64,
+            "Patrimonio": 23015636.03,
             "Hon_SG": 2.3,
             "Hon_SD": 0.15
         },
@@ -33605,7 +33605,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bull Market Asset Management S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 603327268.79,
+            "Patrimonio": 603327245.21,
             "Hon_SG": 1.5,
             "Hon_SD": 0.15
         },
@@ -34811,7 +34811,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 5369975397.04,
+            "Patrimonio": 5369975400.87,
             "Hon_SG": 2.0825,
             "Hon_SD": 0.3675
         },
@@ -34919,7 +34919,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Provinfondos S.A.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Provincia de Buenos Aires",
-            "Patrimonio": 284411388097.79,
+            "Patrimonio": 285672363683.49,
             "Hon_SG": 1.0,
             "Hon_SD": 1.5
         },
@@ -34928,7 +34928,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Provinfondos S.A.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Provincia de Buenos Aires",
-            "Patrimonio": 1820262275795.53,
+            "Patrimonio": 1831926706421.26,
             "Hon_SG": 1.4,
             "Hon_SD": 0.5
         },
@@ -35000,7 +35000,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Adcap Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 384870520025.06,
+            "Patrimonio": 384834043025.06,
             "Hon_SG": 1.92,
             "Hon_SD": 0.121
         },
@@ -35036,7 +35036,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Adcap Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 192358812.81,
+            "Patrimonio": 195516778.43,
             "Hon_SG": 2.82,
             "Hon_SD": 0.121
         },
@@ -35117,7 +35117,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Adcap Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 17818281677.35,
+            "Patrimonio": 18055781677.34,
             "Hon_SG": 1.82,
             "Hon_SD": 0.121
         },
@@ -35180,7 +35180,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 1909258238001.45,
+            "Patrimonio": 1964205056500.99,
             "Hon_SG": 1.7119,
             "Hon_SD": 0.1701
         },
@@ -35189,7 +35189,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 238214942966.43,
+            "Patrimonio": 239156674320.05,
             "Hon_SG": 2.8473,
             "Hon_SD": 0.2847
         },
@@ -35207,7 +35207,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 61127477.01,
+            "Patrimonio": 62161907.7,
             "Hon_SG": 2.8473,
             "Hon_SD": 0.2847
         },
@@ -35243,7 +35243,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 221344182387.03,
+            "Patrimonio": 224359685616.57,
             "Hon_SG": 2.35,
             "Hon_SD": 0.1
         },
@@ -35252,7 +35252,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 107267626685.5,
+            "Patrimonio": 106206083624.54,
             "Hon_SG": 1.85,
             "Hon_SD": 0.1
         },
@@ -35261,7 +35261,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 99667706750.11,
+            "Patrimonio": 105026459923.17,
             "Hon_SG": 1.55,
             "Hon_SD": 0.1
         },
@@ -35270,7 +35270,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 236031695002.68,
+            "Patrimonio": 236152454311.87,
             "Hon_SG": 1.45,
             "Hon_SD": 0.1
         },
@@ -35297,7 +35297,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 70829573.43,
+            "Patrimonio": 70863782.08,
             "Hon_SG": 2.5,
             "Hon_SD": 0.1
         },
@@ -35306,7 +35306,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Balanz S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 42857.69,
+            "Patrimonio": 42878.55,
             "Hon_SG": 2.35,
             "Hon_SD": 0.1
         },
@@ -35405,7 +35405,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 71320453491.25,
+            "Patrimonio": 73207569726.04,
             "Hon_SG": 2.93,
             "Hon_SD": 0.33
         },
@@ -35414,7 +35414,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 90370540420.22,
+            "Patrimonio": 91363169274.25,
             "Hon_SG": 1.79,
             "Hon_SD": 0.33
         },
@@ -35423,7 +35423,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 85701232197.25,
+            "Patrimonio": 89014348514.54,
             "Hon_SG": 1.52,
             "Hon_SD": 0.33
         },
@@ -35432,7 +35432,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 19496658417.26,
+            "Patrimonio": 19761145742.02,
             "Hon_SG": 2.93,
             "Hon_SD": 0.33
         },
@@ -35441,7 +35441,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 129002670710.2,
+            "Patrimonio": 132923423291.72,
             "Hon_SG": 1.79,
             "Hon_SD": 0.33
         },
@@ -35450,7 +35450,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 172071.67,
+            "Patrimonio": 172121.68,
             "Hon_SG": 2.93,
             "Hon_SD": 0.33
         },
@@ -35459,7 +35459,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 66227512088.18,
+            "Patrimonio": 66259439191.95,
             "Hon_SG": 1.52,
             "Hon_SD": 0.33
         },
@@ -35720,7 +35720,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Delta Asset Management S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 85571871130.55,
+            "Patrimonio": 88037033203.31,
             "Hon_SG": 3.5,
             "Hon_SD": 0.0847
         },
@@ -35729,7 +35729,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Delta Asset Management S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 682948714831.87,
+            "Patrimonio": 687695901502.38,
             "Hon_SG": 2.0,
             "Hon_SD": 0.0847
         },
@@ -35738,7 +35738,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Delta Asset Management S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 145609691092.43,
+            "Patrimonio": 145690134885.87,
             "Hon_SG": 1.1,
             "Hon_SD": 0.0847
         },
@@ -35765,7 +35765,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Delta Asset Management S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 10120519619.67,
+            "Patrimonio": 10125439366.65,
             "Hon_SG": 3.5,
             "Hon_SD": 0.0847
         },
@@ -35774,7 +35774,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Delta Asset Management S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 445033016876.65,
+            "Patrimonio": 445274492290.6,
             "Hon_SG": 1.46,
             "Hon_SD": 0.0847
         },
@@ -35783,7 +35783,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "BBVA Asset Management Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "BBVA Argentina S.A.",
-            "Patrimonio": 546628807629.71,
+            "Patrimonio": 551494718143.74,
             "Hon_SG": 1.879,
             "Hon_SD": 0.121
         },
@@ -35792,7 +35792,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "BBVA Asset Management Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "BBVA Argentina S.A.",
-            "Patrimonio": 3557360398169.35,
+            "Patrimonio": 3714863023395.58,
             "Hon_SG": 1.979,
             "Hon_SD": 0.121
         },
@@ -35801,7 +35801,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "BBVA Asset Management Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "BBVA Argentina S.A.",
-            "Patrimonio": 121341039.34,
+            "Patrimonio": 121405346.07,
             "Hon_SG": 1.879,
             "Hon_SD": 0.121
         },
@@ -35810,7 +35810,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "BBVA Asset Management Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "BBVA Argentina S.A.",
-            "Patrimonio": 3485414.97,
+            "Patrimonio": 3487252.57,
             "Hon_SG": 1.979,
             "Hon_SD": 0.121
         },
@@ -35828,7 +35828,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 3901046436005.23,
+            "Patrimonio": 3978942831134.62,
             "Hon_SG": 2.975,
             "Hon_SD": 0.525
         },
@@ -35837,7 +35837,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 4763158050918.14,
+            "Patrimonio": 4918622314351.52,
             "Hon_SG": 1.7425,
             "Hon_SD": 0.3075
         },
@@ -35846,7 +35846,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 1034569548603.58,
+            "Patrimonio": 1027566474066.52,
             "Hon_SG": 1.445,
             "Hon_SD": 0.255
         },
@@ -35855,7 +35855,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 406013097949.11,
+            "Patrimonio": 411928498950.94,
             "Hon_SG": 0.4715,
             "Hon_SD": 1.5785
         },
@@ -35900,7 +35900,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 6674135565.04,
+            "Patrimonio": 6976695820.53,
             "Hon_SG": 2.4,
             "Hon_SD": 0.1
         },
@@ -35909,7 +35909,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 141759457032.24,
+            "Patrimonio": 146298599712.28,
             "Hon_SG": 2.15,
             "Hon_SD": 0.1
         },
@@ -35918,7 +35918,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "CMF Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco C.M.F. S.A.",
-            "Patrimonio": 71691587279.76,
+            "Patrimonio": 71737665346.08,
             "Hon_SG": 1.4,
             "Hon_SD": 0.1
         },
@@ -35936,7 +35936,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Delta Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 10372316587.46,
+            "Patrimonio": 10377415997.03,
             "Hon_SG": 3.35,
             "Hon_SD": 0.121
         },
@@ -35945,7 +35945,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Delta Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 10859193068.62,
+            "Patrimonio": 10864882609.28,
             "Hon_SG": 1.5,
             "Hon_SD": 0.121
         },
@@ -35954,7 +35954,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Industrial Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Industrial S.A.",
-            "Patrimonio": 7592405673.13,
+            "Patrimonio": 7589619419.89,
             "Hon_SG": 2.84,
             "Hon_SD": 0.05
         },
@@ -35963,7 +35963,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Industrial Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Industrial S.A.",
-            "Patrimonio": 619846179384.85,
+            "Patrimonio": 608274795137.78,
             "Hon_SG": 1.74,
             "Hon_SD": 0.05
         },
@@ -35972,7 +35972,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Industrial Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Industrial S.A.",
-            "Patrimonio": 1372124067.77,
+            "Patrimonio": 1382935587.51,
             "Hon_SG": 1.44,
             "Hon_SD": 0.05
         },
@@ -35990,7 +35990,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Industrial Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Industrial S.A.",
-            "Patrimonio": 1500317167.87,
+            "Patrimonio": 1544665364.69,
             "Hon_SG": 3.6,
             "Hon_SD": 0.05
         },
@@ -35999,7 +35999,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Patagonia Inversora S.A.U. S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Patagonia S.A.",
-            "Patrimonio": 175039212321.11,
+            "Patrimonio": 175520444919.47,
             "Hon_SG": 1.36,
             "Hon_SD": 0.34
         },
@@ -36008,7 +36008,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Patagonia Inversora S.A.U. S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Patagonia S.A.",
-            "Patrimonio": 1473543393384.67,
+            "Patrimonio": 1516160784687.56,
             "Hon_SG": 1.36,
             "Hon_SD": 0.34
         },
@@ -36017,7 +36017,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Mariva Asset Management S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Mariva S.A.",
-            "Patrimonio": 2724673966.57,
+            "Patrimonio": 2724545015.32,
             "Hon_SG": 1.45,
             "Hon_SD": 0.12
         },
@@ -36026,7 +36026,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Mariva Asset Management S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Mariva S.A.",
-            "Patrimonio": 53631294319.45,
+            "Patrimonio": 56459703915.48,
             "Hon_SG": 1.45,
             "Hon_SD": 0.12
         },
@@ -36035,7 +36035,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Mariva Asset Management S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Mariva S.A.",
-            "Patrimonio": 6558513023.57,
+            "Patrimonio": 2674619569.51,
             "Hon_SG": 3.0,
             "Hon_SD": 0.12
         },
@@ -36044,7 +36044,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Mariva Asset Management S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Mariva S.A.",
-            "Patrimonio": 132478213161.41,
+            "Patrimonio": 121260333548.77,
             "Hon_SG": 1.4498,
             "Hon_SD": 0.12
         },
@@ -36053,7 +36053,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Mariva Asset Management S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Mariva S.A.",
-            "Patrimonio": 800406.74,
+            "Patrimonio": 800835.83,
             "Hon_SG": 3.0,
             "Hon_SD": 0.12
         },
@@ -36098,7 +36098,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "MEGA QM S.A.",
             "Sociedad_Depositaria": "Banco de Servicios y Transacciones S.A. (BST)",
-            "Patrimonio": 326801122473.11,
+            "Patrimonio": 326613857267.35,
             "Hon_SG": 1.39,
             "Hon_SD": 0.121
         },
@@ -36332,7 +36332,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Pellegrini S.A.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco de La Nacion Argentina",
-            "Patrimonio": 268046288319.95,
+            "Patrimonio": 291958355129.82,
             "Hon_SG": 0.96,
             "Hon_SD": 0.54
         },
@@ -36386,7 +36386,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 135207600851.34,
+            "Patrimonio": 135726310619.56,
             "Hon_SG": 2.88,
             "Hon_SD": 0.32
         },
@@ -36395,7 +36395,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 347730581246.64,
+            "Patrimonio": 358855450762.14,
             "Hon_SG": 1.71,
             "Hon_SD": 0.19
         },
@@ -36413,7 +36413,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 546012126848.87,
+            "Patrimonio": 548964521260.01,
             "Hon_SG": 2.88,
             "Hon_SD": 0.32
         },
@@ -36422,7 +36422,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 2895023159890.52,
+            "Patrimonio": 2919320805568.64,
             "Hon_SG": 1.71,
             "Hon_SD": 0.19
         },
@@ -36431,7 +36431,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 1948261078.84,
+            "Patrimonio": 1949018318.11,
             "Hon_SG": 2.25,
             "Hon_SD": 0.25
         },
@@ -36440,7 +36440,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Supervielle Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Supervielle S.A.",
-            "Patrimonio": 415641848392.72,
+            "Patrimonio": 438039976372.16,
             "Hon_SG": 2.45,
             "Hon_SD": 0.05
         },
@@ -36449,7 +36449,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Supervielle Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Supervielle S.A.",
-            "Patrimonio": 30485079681.63,
+            "Patrimonio": 30515057379.99,
             "Hon_SG": 3.92,
             "Hon_SD": 0.08
         },
@@ -36458,7 +36458,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Supervielle Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Supervielle S.A.",
-            "Patrimonio": 727954843077.11,
+            "Patrimonio": 675422103562.32,
             "Hon_SG": 1.715,
             "Hon_SD": 0.035
         },
@@ -36467,7 +36467,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Supervielle Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Supervielle S.A.",
-            "Patrimonio": 53253879.9,
+            "Patrimonio": 53281382.7,
             "Hon_SG": 2.45,
             "Hon_SD": 0.05
         },
@@ -36476,7 +36476,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Puente Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 2410591441.71,
+            "Patrimonio": 2448743188.3,
             "Hon_SG": 2.75,
             "Hon_SD": 0.12
         },
@@ -36485,7 +36485,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Puente Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 60583304321.67,
+            "Patrimonio": 62718455824.52,
             "Hon_SG": 1.5,
             "Hon_SD": 0.12
         },
@@ -36521,7 +36521,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "SBS Asset Management S.A.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 33486883369.1,
+            "Patrimonio": 33505664219.15,
             "Hon_SG": 2.5,
             "Hon_SD": 0.1
         },
@@ -36530,7 +36530,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "SBS Asset Management S.A.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 129205730137.28,
+            "Patrimonio": 121243052834.65,
             "Hon_SG": 2.0,
             "Hon_SD": 0.1
         },
@@ -36539,7 +36539,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "SBS Asset Management S.A.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 16578494267.46,
+            "Patrimonio": 16588248310.21,
             "Hon_SG": 1.5,
             "Hon_SD": 0.1
         },
@@ -36548,7 +36548,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "SBS Asset Management S.A.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 87118178367.07,
+            "Patrimonio": 87120025923.43,
             "Hon_SG": 1.25,
             "Hon_SD": 0.1
         },
@@ -36593,7 +36593,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 2449550029117.04,
+            "Patrimonio": 2479350973710.37,
             "Hon_SG": 0.7944,
             "Hon_SD": 2.4556
         },
@@ -36602,7 +36602,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 1965699971819.53,
+            "Patrimonio": 2054207799708.45,
             "Hon_SG": 0.9179,
             "Hon_SD": 1.0322
         },
@@ -36611,7 +36611,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 12501948887.7,
+            "Patrimonio": 12655511459.98,
             "Hon_SG": 1.5574,
             "Hon_SD": 1.6927
         },
@@ -36620,7 +36620,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 1141963249427.17,
+            "Patrimonio": 1123109293064.55,
             "Hon_SG": 0.9074,
             "Hon_SD": 1.0427
         },
@@ -36629,7 +36629,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 1329063615.49,
+            "Patrimonio": 1329742699.23,
             "Hon_SG": 0.7319,
             "Hon_SD": 2.2678
         },
@@ -36638,7 +36638,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 63665034496.52,
+            "Patrimonio": 63263038290.57,
             "Hon_SG": 0.1365,
             "Hon_SD": 0.8635
         },
@@ -36647,7 +36647,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 1488459752947.03,
+            "Patrimonio": 1488459752937.18,
             "Hon_SG": 0.7319,
             "Hon_SD": 2.2681
         },
@@ -36656,7 +36656,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 142693295352.47,
+            "Patrimonio": 142693295352.33,
             "Hon_SG": 0.9679,
             "Hon_SD": 1.0822
         },
@@ -36800,7 +36800,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Mariva Asset Management S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Mariva S.A.",
-            "Patrimonio": 2776935146.35,
+            "Patrimonio": 2920454108.04,
             "Hon_SG": 2.25,
             "Hon_SD": 0.12
         },
@@ -36809,7 +36809,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Mariva Asset Management S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Mariva S.A.",
-            "Patrimonio": 6795579180.13,
+            "Patrimonio": 7157639929.01,
             "Hon_SG": 2.25,
             "Hon_SD": 0.12
         },
@@ -37097,7 +37097,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Comafi Administradora de Inversiones S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 10569.1,
+            "Patrimonio": 10574.76,
             "Hon_SG": 2.4,
             "Hon_SD": 0.1
         },
@@ -37106,7 +37106,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Comafi Administradora de Inversiones S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 31894551871.64,
+            "Patrimonio": 31912488429.79,
             "Hon_SG": 1.45,
             "Hon_SD": 0.1
         },
@@ -37115,7 +37115,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Comafi Administradora de Inversiones S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 7828241670.81,
+            "Patrimonio": 7782531400.67,
             "Hon_SG": 2.4,
             "Hon_SD": 0.1
         },
@@ -37124,7 +37124,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Comafi Administradora de Inversiones S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 193930390804.71,
+            "Patrimonio": 197886497603.78,
             "Hon_SG": 1.45,
             "Hon_SD": 0.1
         },
@@ -37178,7 +37178,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 135839490517.81,
+            "Patrimonio": 127842321869.92,
             "Hon_SG": 2.22,
             "Hon_SD": 0.287
         },
@@ -37187,7 +37187,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 42627391407.91,
+            "Patrimonio": 42774287605.67,
             "Hon_SG": 2.8098,
             "Hon_SD": 0.3152
         },
@@ -37196,7 +37196,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Ciudad Administradora de Activos S.A.U.",
             "Sociedad_Depositaria": "Banco Ciudad de Buenos Aires",
-            "Patrimonio": 59665898033.8,
+            "Patrimonio": 58997978712.25,
             "Hon_SG": 2.82,
             "Hon_SD": 0.15
         },
@@ -37205,7 +37205,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Ciudad Administradora de Activos S.A.U.",
             "Sociedad_Depositaria": "Banco Ciudad de Buenos Aires",
-            "Patrimonio": 211944173693.62,
+            "Patrimonio": 218021311609.38,
             "Hon_SG": 2.02,
             "Hon_SD": 0.15
         },
@@ -37277,7 +37277,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Adcap Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 144452458.61,
+            "Patrimonio": 144446458.61,
             "Hon_SG": 0.12,
             "Hon_SD": 0.0847
         },
@@ -37349,7 +37349,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 58962832.39,
+            "Patrimonio": 58987406.75,
             "Hon_SG": 0.1352,
             "Hon_SD": 0.0134
         },
@@ -37358,7 +37358,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 61572857.83,
+            "Patrimonio": 61710075.24,
             "Hon_SG": 0.4519,
             "Hon_SD": 0.0452
         },
@@ -37367,7 +37367,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 32853365.25,
+            "Patrimonio": 32863549.37,
             "Hon_SG": 0.2914,
             "Hon_SD": 0.0324
         },
@@ -37376,7 +37376,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 10975493.46,
+            "Patrimonio": 10975588.29,
             "Hon_SG": 0.2079,
             "Hon_SD": 0.0208
         },
@@ -37421,7 +37421,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "ICBC Investments Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "ICBC (Arg) S.A.",
-            "Patrimonio": 130242.85,
+            "Patrimonio": 130243.57,
             "Hon_SG": 0.3164,
             "Hon_SD": 0.0316
         },
@@ -37556,7 +37556,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 7198515.83,
+            "Patrimonio": 7199116.66,
             "Hon_SG": 0.32,
             "Hon_SD": 0.03
         },
@@ -37565,7 +37565,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Bancor Fondos S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco de Cordoba S.A.",
-            "Patrimonio": 4581512.07,
+            "Patrimonio": 4581550.44,
             "Hon_SG": 0.32,
             "Hon_SD": 0.03
         },
@@ -37646,7 +37646,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Delta Asset Management S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 24285658.54,
+            "Patrimonio": 24355014.23,
             "Hon_SG": 0.25,
             "Hon_SD": 0.0605
         },
@@ -37655,7 +37655,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Delta Asset Management S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 34783390.57,
+            "Patrimonio": 34783857.84,
             "Hon_SG": 0.15,
             "Hon_SD": 0.0605
         },
@@ -37664,7 +37664,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Delta Asset Management S.A.",
             "Sociedad_Depositaria": "Banco de Valores S.A.",
-            "Patrimonio": 3740.96,
+            "Patrimonio": 3740.99,
             "Hon_SG": 0.25,
             "Hon_SD": 0.0605
         },
@@ -37682,7 +37682,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "BBVA Asset Management Argentina S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "BBVA Argentina S.A.",
-            "Patrimonio": 67306370.48,
+            "Patrimonio": 68100409.0,
             "Hon_SG": 0.004,
             "Hon_SD": 0.121
         },
@@ -37691,7 +37691,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 2251222385.11,
+            "Patrimonio": 2245415976.37,
             "Hon_SG": 0.425,
             "Hon_SD": 0.075
         },
@@ -37700,7 +37700,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 465563.72,
+            "Patrimonio": 465569.82,
             "Hon_SG": 0.425,
             "Hon_SD": 0.075
         },
@@ -37709,7 +37709,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 2557633.78,
+            "Patrimonio": 2557667.29,
             "Hon_SG": 0.425,
             "Hon_SD": 0.075
         },
@@ -37727,7 +37727,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 100610129.12,
+            "Patrimonio": 100680952.71,
             "Hon_SG": 0.3488,
             "Hon_SD": 0.0263
         },
@@ -37763,7 +37763,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Industrial Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Industrial S.A.",
-            "Patrimonio": 17977703.95,
+            "Patrimonio": 17979383.25,
             "Hon_SG": 0.3,
             "Hon_SD": 0.05
         },
@@ -37772,7 +37772,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Industrial Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Industrial S.A.",
-            "Patrimonio": 185346976.33,
+            "Patrimonio": 187803054.96,
             "Hon_SG": 0.3,
             "Hon_SD": 0.05
         },
@@ -37781,7 +37781,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Industrial Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Industrial S.A.",
-            "Patrimonio": 2973813.9,
+            "Patrimonio": 2973926.04,
             "Hon_SG": 0.3,
             "Hon_SD": 0.05
         },
@@ -37853,7 +37853,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Industrial Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Industrial S.A.",
-            "Patrimonio": 212770.23,
+            "Patrimonio": 212778.3,
             "Hon_SG": 0.3,
             "Hon_SD": 0.05
         },
@@ -37889,7 +37889,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Industrial Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Industrial S.A.",
-            "Patrimonio": 1133442437.36,
+            "Patrimonio": 1133453880.0,
             "Hon_SG": 0.15,
             "Hon_SD": 0.05
         },
@@ -37898,7 +37898,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Patagonia Inversora S.A.U. S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Patagonia S.A.",
-            "Patrimonio": 31160437.95,
+            "Patrimonio": 31245563.36,
             "Hon_SG": 0.24,
             "Hon_SD": 0.06
         },
@@ -37907,7 +37907,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Patagonia Inversora S.A.U. S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Patagonia S.A.",
-            "Patrimonio": 28377537.85,
+            "Patrimonio": 28378004.69,
             "Hon_SG": 0.24,
             "Hon_SD": 0.06
         },
@@ -37916,7 +37916,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Mariva Asset Management S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Mariva S.A.",
-            "Patrimonio": 4699356.1,
+            "Patrimonio": 4699456.34,
             "Hon_SG": 0.25,
             "Hon_SD": 0.12
         },
@@ -37925,7 +37925,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Mariva Asset Management S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Mariva S.A.",
-            "Patrimonio": 11691032.94,
+            "Patrimonio": 11685449.82,
             "Hon_SG": 0.25,
             "Hon_SD": 0.12
         },
@@ -37934,7 +37934,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Mariva Asset Management S.A.U.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Mariva S.A.",
-            "Patrimonio": 3222967.74,
+            "Patrimonio": 3228868.95,
             "Hon_SG": 0.25,
             "Hon_SD": 0.12
         },
@@ -37997,7 +37997,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "MEGA QM S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 276774743.38,
+            "Patrimonio": 283539743.38,
             "Hon_SG": 0.1,
             "Hon_SD": 0.1
         },
@@ -38168,7 +38168,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 267047198.51,
+            "Patrimonio": 267219278.14,
             "Hon_SG": 0.45,
             "Hon_SD": 0.05
         },
@@ -38177,7 +38177,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 474273839.84,
+            "Patrimonio": 476489565.72,
             "Hon_SG": 0.36,
             "Hon_SD": 0.04
         },
@@ -38186,7 +38186,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 8600812.34,
+            "Patrimonio": 8600918.32,
             "Hon_SG": 0.45,
             "Hon_SD": 0.05
         },
@@ -38195,7 +38195,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 1033106.59,
+            "Patrimonio": 1033119.31,
             "Hon_SG": 0.45,
             "Hon_SD": 0.05
         },
@@ -38204,7 +38204,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 4339664.89,
+            "Patrimonio": 4339731.02,
             "Hon_SG": 0.36,
             "Hon_SD": 0.04
         },
@@ -38213,7 +38213,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Supervielle Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Supervielle S.A.",
-            "Patrimonio": 36424010.62,
+            "Patrimonio": 36424857.42,
             "Hon_SG": 0.294,
             "Hon_SD": 0.006
         },
@@ -38222,7 +38222,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Supervielle Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Supervielle S.A.",
-            "Patrimonio": 12174744.11,
+            "Patrimonio": 12200763.13,
             "Hon_SG": 0.294,
             "Hon_SD": 0.006
         },
@@ -38240,7 +38240,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Supervielle Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Supervielle S.A.",
-            "Patrimonio": 70923.43,
+            "Patrimonio": 70925.28,
             "Hon_SG": 0.196,
             "Hon_SD": 0.004
         },
@@ -38249,7 +38249,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Puente Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 3165060.63,
+            "Patrimonio": 3155079.86,
             "Hon_SG": 0.35,
             "Hon_SD": 0.09
         },
@@ -38258,7 +38258,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Puente Asset Management S.A.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 2234272.5,
+            "Patrimonio": 2234288.41,
             "Hon_SG": 0.3,
             "Hon_SD": 0.09
         },
@@ -38321,7 +38321,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Santander Asset Management G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Santander Argentina S.A.",
-            "Patrimonio": 1306713270.09,
+            "Patrimonio": 1306713270.08,
             "Hon_SG": 0.0907,
             "Hon_SD": 0.2543
         },
@@ -38438,7 +38438,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "SBS Asset Management S.A.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 1640739.15,
+            "Patrimonio": 1640765.85,
             "Hon_SG": 0.2,
             "Hon_SD": 0.1
         },
@@ -38447,7 +38447,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "SBS Asset Management S.A.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 41778792.52,
+            "Patrimonio": 41779472.24,
             "Hon_SG": 0.2,
             "Hon_SD": 0.1
         },
@@ -38456,7 +38456,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "SBS Asset Management S.A.S.G.F.C.I.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 1954.0,
+            "Patrimonio": 1954.03,
             "Hon_SG": 0.2,
             "Hon_SD": 0.1
         },
@@ -38492,27 +38492,27 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Comafi Administradora de Inversiones S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 5162877.64,
-            "Hon_SG": 0.0,
-            "Hon_SD": 0.0
+            "Patrimonio": 5162991.28,
+            "Hon_SG": 0.08,
+            "Hon_SD": 0.05
         },
         {
             "Fondo": "Unico Liquidez Dólares - Clase D",
             "Moneda": "USD",
             "Sociedad_Gerente": "Comafi Administradora de Inversiones S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 7958280.63,
-            "Hon_SG": 0.0,
-            "Hon_SD": 0.0
+            "Patrimonio": 8120322.5,
+            "Hon_SG": 0.1,
+            "Hon_SD": 0.05
         },
         {
             "Fondo": "Unico Liquidez Dólares - Clase E",
             "Moneda": "USD",
             "Sociedad_Gerente": "Comafi Administradora de Inversiones S.G.F.C.I.S.A.U.",
             "Sociedad_Depositaria": "Banco Comafi S.A.",
-            "Patrimonio": 3775546.21,
-            "Hon_SG": 0.0,
-            "Hon_SD": 0.0
+            "Patrimonio": 3775629.84,
+            "Hon_SG": 0.08,
+            "Hon_SD": 0.05
         },
         {
             "Fondo": "Wise Capital Dollar Money Market - Clase A",
@@ -38555,7 +38555,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Ciudad Administradora de Activos S.A.U.",
             "Sociedad_Depositaria": "Banco Ciudad de Buenos Aires",
-            "Patrimonio": 25385825.44,
+            "Patrimonio": 25404958.72,
             "Hon_SG": 0.12,
             "Hon_SD": 0.05
         },
@@ -38564,7 +38564,7 @@
             "Moneda": "USD",
             "Sociedad_Gerente": "Ciudad Administradora de Activos S.A.U.",
             "Sociedad_Depositaria": "Banco Ciudad de Buenos Aires",
-            "Patrimonio": 3574462.52,
+            "Patrimonio": 3574527.56,
             "Hon_SG": 0.12,
             "Hon_SD": 0.05
         },
