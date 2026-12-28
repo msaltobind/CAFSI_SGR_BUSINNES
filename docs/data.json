@@ -1,7 +1,7 @@
 {
-    "fecha_actualizacion": "25/12/2026 08:57:18",
+    "fecha_actualizacion": "28/12/2026 10:55:19",
     "archivo_origen": "20261224_Planilla_Diaria_A.xlsx",
-    "resumen_ia": "<p><b>Análisis de Posicionamiento Competitivo - Rol Sociedad Depositaria (Cierre de Hoy):</b> En el segmento <b>ARS</b>, Banco Industrial (BIND) lidera sólidos volúmenes con un AUM de 12.85 billones, ubicándose estratégicamente entre Banco de Valores (14.10 billones) y Banco Comafi (11.10 billones). Sin embargo, en las denominaciones en <b>USD</b> y <b>USB</b>, BIND registra un AUM de 0.00 billones, quedando rezagados frente a la presencia activa de Banco de Valores y Banco Comafi en moneda extranjera. Las carteras en distintas monedas se mantienen estrictamente segmentadas y no son acumulables.</p>\n\n<p><b>Estrategia de Precios y Lectura de Mercado:</b> Nuestra estructura de honorarios en <b>ARS</b> opera con una agresividad notable, registrando un Fee promedio de 0.057%, significativamente por debajo de Banco de Valores (0.110%) y Banco Comafi (0.127%). En <b>USD</b>, BIND replica esta política de eficiencia con un Fee de 0.052% frente al ~0.10% de la competencia. Esta estrategia de precios diferencial posiciona a BIND como el actor más competitivo del mercado en costos, traccionando volumen y captación en ARS, aunque exige evaluar si este diferencial erosiona rentabilidad o si funciona como un vector óptimo de penetración que debemos replicar para capturar cuota en el segmento en moneda extranjera (USD/USB).</p>",
+    "resumen_ia": "<p><b>Análisis de Posicionamiento Competitivo (Rol Sociedad Depositaria):</b> En el segmento en <b>ARS</b>, Banco Industrial lidera en volumen con un AUM de <b>12.86 billones</b>, superando a Banco Comafi (11.10 billones) y ubicándose por debajo de Banco de Valores (14.10 billones). No obstante, nuestra estrategia de precios en pesos es marcadamente más agresiva, operando con un fee promedio de <b>0.057%</b>, lo que representa aproximadamente la mitad de la tasa de Banco de Valores (0.110%) y de Banco Comafi (0.127%). En cuanto a las monedas <b>USD</b> y <b>USB</b>, Banco Industrial registra un AUM de <b>0.00 billones</b>, manteniendo una estructura de honorarios marginales del <b>0.052%</b> en dólares, mientras que nuestros competidores operan con bases activas en dichas divisas y tasas superiores que oscilan entre el <b>0.096% y 0.113%</b>.</p>\n\n<p><b>Lectura Estratégica para el Directorio:</b> La evidencia confirma que BIND compite mediante una clara estrategia de liderazgo en costos y penetración de volumen en el mercado local en <b>ARS</b>. Nuestro fee promedio (0.057%) es significativamente inferior al de la competencia directa, lo que nos permite traccionar y sostener un volumen robusto de AUM frente a Comafi, disputando el liderazgo de mercado con Banco de Valores. Sin embargo, este diferencial de precios tan estrecho exige evaluar la rentabilidad marginal por cliente y plantea un desafío crítico en <b>USD y USB</b>, donde la ausencia de AUM evidencia una oportunidad no explotada para diversificar ingresos en moneda extranjera y capitalizar nuestra infraestructura como sociedad depositaria.</p>",
     "fondos": [
         {
             "Fondo": "BAVSA Renta Balanceado IX - Clase A",
@@ -34910,7 +34910,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Proahorro Administradora de Activos S.A.",
             "Sociedad_Depositaria": "Banco Credicoop Coop. Ltdo.",
-            "Patrimonio": 1642346289900.56,
+            "Patrimonio": 1676088380571.59,
             "Hon_SG": 0.05,
             "Hon_SD": 1.75
         },
@@ -35828,7 +35828,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 3978942831134.62,
+            "Patrimonio": 4026827427863.09,
             "Hon_SG": 2.975,
             "Hon_SD": 0.525
         },
@@ -35837,7 +35837,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 4918622314351.52,
+            "Patrimonio": 5031795528662.76,
             "Hon_SG": 1.7425,
             "Hon_SD": 0.3075
         },
@@ -35846,7 +35846,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 1027566474066.52,
+            "Patrimonio": 1043403814348.93,
             "Hon_SG": 1.445,
             "Hon_SD": 0.255
         },
@@ -35855,7 +35855,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Galicia Asset Management S.A.U.",
             "Sociedad_Depositaria": "Banco de Galicia y Buenos Aires S.A.",
-            "Patrimonio": 411928498950.94,
+            "Patrimonio": 415486549363.33,
             "Hon_SG": 0.4715,
             "Hon_SD": 1.5785
         },
@@ -35963,7 +35963,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Industrial Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Industrial S.A.",
-            "Patrimonio": 608274795137.78,
+            "Patrimonio": 626463627769.46,
             "Hon_SG": 1.74,
             "Hon_SD": 0.05
         },
@@ -35972,7 +35972,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Industrial Asset Management S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Industrial S.A.",
-            "Patrimonio": 1382935587.51,
+            "Patrimonio": 1381935587.51,
             "Hon_SG": 1.44,
             "Hon_SD": 0.05
         },
@@ -36413,7 +36413,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 548964521260.01,
+            "Patrimonio": 553787122976.56,
             "Hon_SG": 2.88,
             "Hon_SD": 0.32
         },
@@ -36422,7 +36422,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 2919320805568.64,
+            "Patrimonio": 2949361726103.34,
             "Hon_SG": 1.71,
             "Hon_SD": 0.19
         },
@@ -36431,7 +36431,7 @@
             "Moneda": "ARS",
             "Sociedad_Gerente": "Macro Fondos S.G.F.C.I.S.A.",
             "Sociedad_Depositaria": "Banco Macro S.A.",
-            "Patrimonio": 1949018318.11,
+            "Patrimonio": 1950033726.87,
             "Hon_SG": 2.25,
             "Hon_SD": 0.25
         },
