@@ -1,5 +1,5 @@
 {
-    "fecha_actualizacion": "28/12/2026 10:55:23",
+    "fecha_actualizacion": "29/12/2026 10:19:41",
     "fuente": "https://www.cnv.gov.ar/SitioWeb/FondosComunesInversion",
     "cerrados": [
         {
@@ -198,15 +198,6 @@
     "abiertos": [
         {
             "fecha": "21 dic. 2026",
-            "denominacion": "Vinci Compass Calificado Pesos Fci",
-            "objeto": "Renta Mixta",
-            "sociedad_gerente": "INVESTIS ASSET MANAGEMENT S.A. SOC.GTE. de FCI",
-            "sociedad_depositaria": "BACS Banco de Crédito y Securitización S.A.",
-            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/C2962A66-3BB3-4824-BF8C-593111089D5A",
-            "fecha_iso": "2026-12-21"
-        },
-        {
-            "fecha": "21 dic. 2026",
             "denominacion": "Ciclo Nova Balanceado Ii",
             "objeto": "Renta Mixta",
             "sociedad_gerente": "CICLO NOVA ASSET MANAGEMENT S.A.",
@@ -221,6 +212,15 @@
             "sociedad_gerente": "ALLARIA FONDOS ADMINISTRADOS SGFCI S.A.",
             "sociedad_depositaria": "Banco de Valores S.A.",
             "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/B5B50234-D2F4-4324-AA8D-0E4855D53446",
+            "fecha_iso": "2026-12-21"
+        },
+        {
+            "fecha": "21 dic. 2026",
+            "denominacion": "Vinci Compass Calificado Pesos Fci",
+            "objeto": "Renta Mixta",
+            "sociedad_gerente": "INVESTIS ASSET MANAGEMENT S.A. SOC.GTE. de FCI",
+            "sociedad_depositaria": "BACS Banco de Crédito y Securitización S.A.",
+            "reglamento": "https://aif2.cnv.gov.ar/Presentations/publicview/C2962A66-3BB3-4824-BF8C-593111089D5A",
             "fecha_iso": "2026-12-21"
         },
         {
